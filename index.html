@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English for Order Follow-up</title>
+<meta name="claude:search" content="A personal English speaking-practice web app for an order follow-up (merchandiser) job in export manufacturing. You see a Vietnamese sentence with Chinese, say it in English, then reveal the answer with US audio, IPA for hard words, speech checking and voice recording for shadowing. Also has role-play calls with customers, business email templates and industry vocabulary for golf heads, electronics and furniture. Flashcard style, cobalt and white.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d14,#e8ebf5);--mut:light-dark(#596075,#9aa3bd);--pale:light-dark(#eef2ff,#141a33);--line:light-dark(#d6ddf5,#263056);--blue:light-dark(#1240e0,#6f8cff);--on:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+h1,h2,h3,.en{font-family:"Space Grotesk",Inter,system-ui,sans-serif}
+button{font:inherit;font-size:16px;min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button.pri{background:var(--blue);border-color:var(--blue);color:var(--on);font-weight:600}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:disabled{opacity:.4}
+.zh{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+.scroll{overflow-x:auto;display:flex;gap:8px;padding-bottom:6px;scrollbar-width:thin}
+.scroll button{flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:#1240e0;color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 20px;padding-top:22px;padding-bottom:18px}
+header h1{margin:0;font-size:clamp(28px,4.5vw,44px);line-height:1.05;font-weight:700}
+header p{margin:6px 0 0;opacity:.85;font-size:15px}
+#total{font-size:15px;opacity:.9}
+nav{background:#0b2aa8}
+nav .scroll{padding:8px 0;flex-wrap:wrap}
+nav button{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+nav button.on{background:#fff;color:#1240e0;border-color:#fff;font-weight:600}
+</style>
+<header><div class="wrap"><div><h1>English for Order Follow-up</h1><p>Luyện nói phản xạ tiếng Anh cho nhân viên nghiệp vụ, theo dõi đơn hàng</p></div><div id="total"></div></div></header>
+<nav><div class="wrap scroll" id="tabs">
+<button data-tab="flash">Phản xạ</button><button data-tab="scen">Tình huống</button><button data-tab="role">Nhập vai</button><button data-tab="iv">Phỏng vấn</button><button data-tab="life">Đời sống</button><button data-tab="mail">Email</button><button data-tab="vocab">Từ vựng</button><button data-tab="help">Cách học</button>
+</div></nav>
+
+<style>
+main{padding:18px 0 40px}
+.topics{margin-bottom:14px;flex-wrap:wrap;overflow:visible}
+.topics button small{opacity:.7;margin-left:6px}
+.card{background:var(--pale);border-radius:18px;padding:clamp(18px,4vw,34px);border:1px solid var(--line)}
+.meta{display:flex;justify-content:space-between;gap:10px;color:var(--mut);font-size:14px;margin-bottom:10px}
+.vi{font-size:clamp(22px,3.4vw,30px);font-weight:600;line-height:1.3;margin:0}
+.zhl{color:var(--mut);font-size:19px;margin:8px 0 0}
+.bar{height:6px;background:var(--line);border-radius:6px;margin:20px 0;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--blue)}
+.en{font-size:clamp(23px,3.6vw,32px);font-weight:600;color:var(--blue);line-height:1.25;margin:0}
+.en .miss{color:var(--mut);text-decoration:underline dotted}
+.ipa{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.ipa span{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:15px}
+.ipa b{font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.out{min-height:24px;margin-top:10px;font-size:15px;color:var(--mut)}
+.out b{color:var(--ink)}
+.grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:22px}
+.grade button{min-height:54px}
+.opts{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:18px;font-size:15px;color:var(--mut)}
+.opts label{display:flex;align-items:center;gap:6px}
+.opts select,.opts input{font-size:16px}
+.bub{border-radius:14px;padding:14px 16px;margin:10px 0;max-width:46em}
+.them{background:var(--bg);border:1px solid var(--line)}
+.me{background:var(--blue);color:#fff;margin-left:auto}
+.who{font-size:13px;opacity:.75;margin-bottom:2px}
+.task{border-left:4px solid var(--blue);padding:8px 14px;margin:14px 0;background:var(--bg);border-radius:0 10px 10px 0}
+.line{padding:12px 0;border-bottom:1px solid var(--line)}
+.line .v{color:var(--mut);font-size:15px}
+.line .e{font-size:18px;margin-top:2px}
+.line .e.hide{color:transparent;background:var(--line);border-radius:6px;cursor:pointer;user-select:none}
+.subj{font-weight:600;margin:6px 0 4px}
+.vrow{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.vrow .w{font-weight:600}.vrow .p{color:var(--mut);font-size:15px}
+@media(max-width:600px){.vrow{grid-template-columns:minmax(0,1fr) auto}.vrow .m{grid-column:1/-1}}
+.sh{font-size:clamp(22px,3vw,28px);margin:0 0 8px;line-height:1.15}
+.ctx{margin:0 0 6px}
+.hint{color:var(--mut);font-size:15px;margin:14px 0 6px}
+.plan{margin:6px 0 0;padding-left:22px}.plan li{margin:4px 0;font-weight:500}
+.step{padding:14px 0;border-bottom:1px solid var(--line)}
+.step .sl{font-size:13px;font-weight:600;color:var(--blue)}
+.step .v{margin-top:2px}
+.step .e{font-size:19px;margin-top:4px}
+.step .e.hide{color:transparent;background:var(--line);border-radius:6px;cursor:pointer;user-select:none}
+.para{font-size:20px;line-height:1.6;margin:16px 0 0}.para.gone{display:none}
+.tips{margin:0;padding-left:20px}.tips li{margin:5px 0}
+.help h2{font-size:26px;margin:0 0 8px}
+.help li{margin:6px 0}
+.note{font-size:13px;color:var(--mut);margin-top:16px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:15px;max-width:90vw;display:none}
+</style>
+<main><div class="wrap" id="app"></div></main>
+<div id="toast"></div>
+
+<script>
+{
+// ---------- DATA ----------
+// [Tiếng Việt, 中文, English, từ khó "word /ipa/; ..."]
+const T=[
+{id:'num',name:'Số, ngày, số lượng',items:[
+['Số lượng đơn này là 3.500 cái.','这个订单数量是3500个。','The order quantity is 3,500 pieces.','quantity /ˈkwɑːn.t̬ə.t̬i/'],
+['Hàng sẽ sẵn sàng giao vào ngày 20 tháng 1.','货物1月20日可以出货。','The goods will be ready to ship on January 20th.','ready to ship /ˈred.i tə ʃɪp/'],
+['Đơn giá là 12,50 đô mỗi cái, giá FOB.','单价是每个12.5美元，FOB价。','The unit price is 12.50 dollars per piece, FOB.','unit price /ˈjuː.nɪt praɪs/; FOB = free on board'],
+['Chúng tôi đã giao 2.000 cái, 1.500 cái còn lại vẫn đang sản xuất.','我们已经出了2000个，剩下的1500个还在生产。','We have shipped 2,000 pieces. The remaining 1,500 pieces are still in production.','remaining /rɪˈmeɪ.nɪŋ/'],
+['Bạn có thể nhắc lại số PO được không?','你能再说一遍PO号吗？','Could you repeat the PO number, please?','repeat /rɪˈpiːt/'],
+['Tôi xác nhận lại: PO 4521, 800 cái, giao ngày 5 tháng 3.','我确认一下：PO 4521，800个，3月5日交货。','Let me confirm: PO 4521, 800 pieces, delivery on March 5th.','confirm /kənˈfɝːm/'],
+['Thời gian sản xuất là 25 ngày làm việc.','生产周期是25个工作日。','The lead time is 25 working days.','lead time /ˈliːd taɪm/'],
+['Số lượng đặt hàng tối thiểu là 500 cái.','最小起订量是500个。','The minimum order quantity is 500 pieces.','minimum /ˈmɪn.ə.məm/; MOQ /ˌem.oʊˈkjuː/']]},
+{id:'po',name:'Xác nhận đơn hàng',items:[
+['Chúng tôi đã nhận được PO của quý công ty, cảm ơn.','我们已收到贵司的PO，谢谢。','We have received your PO. Thank you.','received /rɪˈsiːvd/'],
+['Chúng tôi sẽ gửi xác nhận đơn hàng trong hôm nay.','我们今天会发订单确认。','We will send you the order confirmation today.','confirmation /ˌkɑːn.fɚˈmeɪ.ʃən/'],
+['Giá trên PO khác với báo giá, bạn kiểm tra giúp tôi.','PO上的价格和报价不一样，麻烦你核对一下。','The price on the PO is different from our quotation. Could you please check it?','quotation /kwoʊˈteɪ.ʃən/'],
+['Có thể dời ngày giao hàng sang tuần sau không?','交期能推到下周吗？','Is it possible to move the delivery date to next week?','possible /ˈpɑː.sə.bəl/'],
+['Chúng tôi cần bản vẽ mới nhất trước khi bắt đầu sản xuất.','开始生产前我们需要最新的图纸。','We need the latest drawing before we start production.','drawing /ˈdrɑː.ɪŋ/'],
+['Khách muốn tăng số lượng thêm 1.000 cái.','客户想再加1000个。','The customer wants to increase the quantity by 1,000 pieces.','increase /ɪnˈkriːs/'],
+['Vui lòng gửi cho chúng tôi PO đã sửa.','请把修改后的PO发给我们。','Please send us the revised PO.','revised /rɪˈvaɪzd/'],
+['Đơn này có yêu cầu đóng gói đặc biệt không?','这个订单有特殊包装要求吗？','Does this order have any special packaging requirements?','packaging /ˈpæk.ɪ.dʒɪŋ/; requirements /rɪˈkwaɪɚ.mənts/']]},
+{id:'prog',name:'Tiến độ & báo trễ',items:[
+['Đơn hàng đang sản xuất đúng tiến độ.','订单生产进度正常。','The order is on schedule.','schedule /ˈskedʒ.uːl/'],
+['Hiện đã hoàn thành khoảng 60%.','目前已完成约60%。','About 60 percent is finished so far.','percent /pɚˈsent/'],
+['Rất tiếc, đơn hàng sẽ bị trễ khoảng một tuần.','很抱歉，订单会延迟大约一周。','I\'m sorry, but the order will be delayed by about one week.','delayed /dɪˈleɪd/'],
+['Nguyên nhân là nguyên liệu về trễ.','原因是原材料到货晚了。','The reason is that the raw material arrived late.','raw material /rɑː məˈtɪr.i.əl/'],
+['Chúng tôi có thể giao trước 2.000 cái, phần còn lại giao sau.','我们可以先交2000个，剩下的后交。','We can ship 2,000 pieces first and send the rest later.','partial shipment /ˈpɑːr.ʃəl ˈʃɪp.mənt/ = giao một phần'],
+['Chúng tôi đang tăng ca để kịp tiến độ.','我们正在加班赶进度。','We are working overtime to catch up.','overtime /ˈoʊ.vɚ.taɪm/'],
+['Tôi sẽ cập nhật cho bạn vào thứ Sáu.','我周五会更新给你。','I\'ll give you an update on Friday.','update /ˈʌp.deɪt/'],
+['Ngày giao hàng dự kiến mới là 28 tháng 2.','新的预计交期是2月28日。','The new estimated delivery date is February 28th.','estimated /ˈes.tə.meɪ.t̬ɪd/']]},
+{id:'qc',name:'Mẫu & chất lượng',items:[
+['Mẫu đã được gửi bằng DHL hôm qua.','样品昨天已经用DHL寄出了。','The samples were sent by DHL yesterday.','samples /ˈsæm.pəlz/'],
+['Bạn đã nhận được mẫu chưa?','你收到样品了吗？','Have you received the samples yet?',''],
+['Vui lòng duyệt mẫu để chúng tôi bắt đầu sản xuất hàng loạt.','请确认样品，以便我们开始量产。','Please approve the samples so we can start mass production.','approve /əˈpruːv/; mass production /mæs prəˈdʌk.ʃən/'],
+['Khách phản hồi bề mặt có vết trầy.','客户反馈表面有划痕。','The customer says there are scratches on the surface.','scratches /ˈskrætʃ.ɪz/; surface /ˈsɝː.fɪs/'],
+['Bạn có thể gửi ảnh lỗi cho tôi không?','你能把不良的照片发给我吗？','Could you send me photos of the defects?','defects /ˈdiː.fekts/'],
+['Chúng tôi sẽ tìm nguyên nhân gốc và gửi báo cáo 8D.','我们会调查根本原因并提交8D报告。','We will find the root cause and send you an 8D report.','root cause /ruːt kɑːz/'],
+['Tỷ lệ lỗi của lô này là 2%.','这批的不良率是2%。','The defect rate of this lot is 2 percent.','defect rate /ˈdiː.fekt reɪt/'],
+['Chúng tôi sẽ làm lại các sản phẩm bị lỗi.','我们会返工不良品。','We will rework the defective parts.','rework /riːˈwɝːk/; defective /dɪˈfek.tɪv/']]},
+{id:'ship',name:'Giao hàng & chứng từ',items:[
+['Chúng tôi đã đặt chỗ tàu, ETD là ngày 10 tháng 3.','我们已经订舱了，ETD是3月10日。','We have booked the vessel. The ETD is March 10th.','vessel /ˈves.əl/; ETD = estimated time of departure'],
+['Hàng sẽ được đóng vào container 40 feet.','货物会装40尺柜。','The goods will be loaded into a 40-foot container.','container /kənˈteɪ.nɚ/'],
+['Tôi gửi kèm hóa đơn và phiếu đóng gói.','附件是发票和装箱单。','Please find attached the invoice and packing list.','attached /əˈtætʃt/; invoice /ˈɪn.vɔɪs/'],
+['Bạn kiểm tra bản nháp vận đơn giúp tôi.','请帮我核对提单草稿。','Could you please check the draft B/L?','B/L = bill of lading /ˈleɪ.dɪŋ/'],
+['Bạn có cần giấy chứng nhận xuất xứ (C/O) không?','你们需要产地证吗？','Do you need a certificate of origin?','certificate /sɚˈtɪf.ə.kət/; origin /ˈɔːr.ə.dʒɪn/'],
+['Hàng dự kiến đến cảng Los Angeles ngày 5 tháng 4.','货物预计4月5日到洛杉矶港。','The goods are expected to arrive at the port of Los Angeles on April 5th.','expected /ɪkˈspek.tɪd/'],
+['Mỗi thùng 20 cái, tổng cộng 150 thùng.','每箱20个，共150箱。','Each carton holds 20 pieces, 150 cartons in total.','carton /ˈkɑːr.tən/'],
+['Ngày cắt máng là thứ Tư.','截关日是周三。','The cut-off date is Wednesday.','cut-off /ˈkʌt.ɑːf/; Wednesday /ˈwenz.deɪ/']]},
+{id:'call',name:'Gọi điện & họp online',items:[
+['Xin chào, tôi là Linh ở phòng kinh doanh.','你好，我是销售部的Linh。','Hi, this is Linh from the sales department.','department /dɪˈpɑːrt.mənt/'],
+['Bây giờ bạn có tiện nói chuyện không?','你现在方便说话吗？','Is this a good time to talk?',''],
+['Xin lỗi, tôi nghe chưa rõ. Bạn nói chậm lại được không?','不好意思，我没听清。你能说慢一点吗？','Sorry, I didn\'t catch that. Could you speak a little more slowly?','catch /kætʃ/'],
+['Cho tôi hỏi lại cho rõ, ý bạn là phải giao trước thứ Sáu?','我确认一下，你的意思是周五前必须出货？','Just to clarify, do you mean we need to ship before Friday?','clarify /ˈkler.ə.faɪ/'],
+['Để tôi kiểm tra với nhà máy rồi báo lại bạn.','我跟工厂确认一下再回复你。','Let me check with the factory and get back to you.','get back to you = phản hồi lại'],
+['Tôi sẽ gửi email tóm tắt sau cuộc họp.','会后我会发邮件总结。','I\'ll send a summary email after the meeting.','summary /ˈsʌm.ɚ.i/'],
+['Bạn có thấy màn hình của tôi không?','你能看到我的屏幕吗？','Can you see my screen?',''],
+['Cảm ơn bạn đã dành thời gian.','谢谢你抽出时间。','Thank you for your time.','']]},
+{id:'job',name:'Phỏng vấn xin việc',items:[
+['Tôi có kinh nghiệm làm chứng từ xuất nhập khẩu.','我有进出口单证工作经验。','I have experience in import and export documentation.','experience /ɪkˈspɪr.i.əns/; documentation /ˌdɑː.kjə.menˈteɪ.ʃən/'],
+['Tôi nói tiếng Trung lưu loát.','我中文很流利。','I speak Chinese fluently.','fluently /ˈfluː.ənt.li/'],
+['Tôi đã theo dõi đơn hàng từ lúc nhận PO đến khi giao hàng.','我负责过从接PO到出货的订单跟进。','I have followed up on orders from receiving the PO to shipment.','follow up /ˈfɑː.loʊ ʌp/'],
+['Tôi quen làm việc với bộ phận sản xuất và QC.','我习惯和生产及品检部门合作。','I\'m used to working with the production and QC teams.','used to working /juːst tə ˈwɝː.kɪŋ/'],
+['Tôi sử dụng Excel thành thạo.','我熟练使用Excel。','I\'m comfortable working with Excel.','comfortable /ˈkʌmf.tɚ.bəl/'],
+['Điểm mạnh của tôi là cẩn thận và có trách nhiệm.','我的优点是细心、有责任感。','My strengths are attention to detail and a strong sense of responsibility.','strengths /streŋkθs/; responsibility /rɪˌspɑːn.səˈbɪl.ə.t̬i/'],
+['Tôi muốn cải thiện tiếng Anh để làm việc với khách hàng quốc tế.','我想提高英语，以便和国际客户合作。','I want to improve my English so I can work with international customers.','improve /ɪmˈpruːv/; international /ˌɪn.t̬ɚˈnæʃ.ən.əl/'],
+['Hiện tôi làm ở một công ty in 3D kim loại sản xuất đầu gậy golf.','我目前在一家生产高尔夫球头的金属3D打印公司工作。','I currently work at a metal 3D printing company that makes golf club heads.','currently /ˈkɝː.ənt.li/']]}
+];
+
+// Nhập vai: [câu của khách, dịch, nhiệm vụ của bạn, câu mẫu]
+const RP=[
+{name:'Khách hỏi tiến độ, đơn bị trễ',turns:[
+['Hi, I\'m calling about PO 4521. Is everything on schedule?','Chào, tôi gọi về PO 4521. Mọi thứ có đúng tiến độ không?','Chào lại, báo đơn sẽ trễ khoảng 5 ngày.','Hi, thanks for calling. I\'m sorry, but PO 4521 will be delayed by about five days.'],
+['Five days? What happened?','5 ngày à? Có chuyện gì vậy?','Giải thích: nguyên liệu về trễ nên sản xuất bắt đầu muộn.','Our raw material arrived late, so production started later than planned.'],
+['We really need some of the goods by the end of this month.','Chúng tôi rất cần một phần hàng trước cuối tháng này.','Đề xuất giao trước khoảng 2.000 cái trước cuối tháng.','We can ship part of the order first, about 2,000 pieces, by the end of this month.'],
+['OK, that would help. When can you ship the rest?','Vậy thì đỡ. Khi nào giao được phần còn lại?','Phần còn lại giao khoảng ngày 10 tháng 2.','We can ship the remaining pieces around February 10th.'],
+['Alright. Please send me the updated schedule by email.','Được. Gửi tôi lịch giao hàng mới qua email nhé.','Đồng ý, gửi trong hôm nay, cảm ơn khách đã thông cảm.','Sure, I\'ll email you the updated schedule today. Thank you for your understanding.']]},
+{name:'Khách phàn nàn hàng lỗi',turns:[
+['We found scratches on some golf heads in the last shipment.','Chúng tôi thấy vết trầy trên một số đầu gậy ở lô hàng vừa rồi.','Xin lỗi, hỏi có bao nhiêu cái bị lỗi.','I\'m very sorry to hear that. How many pieces have this problem?'],
+['About 50 pieces out of 1,000.','Khoảng 50 trên 1.000 cái.','Xin khách gửi ảnh và số lô.','Could you send me some photos and the lot number, please?'],
+['Sure, I\'ll send them today. What will you do about it?','Được, hôm nay tôi gửi. Bên bạn sẽ xử lý thế nào?','Sẽ tìm nguyên nhân gốc và gửi báo cáo trong 3 ngày.','We will find the root cause and send you a report within three days.'],
+['And what about the defective pieces?','Còn mấy cái bị lỗi thì sao?','Sẽ thay thế miễn phí trong lô hàng tới.','We will replace them free of charge in the next shipment.'],
+['OK. Please make sure this doesn\'t happen again.','Được. Đảm bảo chuyện này không lặp lại nhé.','Hứa sẽ thêm một bước kiểm tra trước mỗi lần giao.','Of course. We will add an extra inspection before every shipment.']]},
+{name:'Khách hỏi báo giá & lead time',turns:[
+['Hi, could you give me a price for 5,000 pieces?','Chào, bạn báo giá giúp tôi cho 5.000 cái được không?','Hỏi khách gửi bản vẽ và yêu cầu vật liệu.','Sure. Could you send me the drawing and the material requirements first?'],
+['I\'ll email them to you now. What\'s your lead time?','Tôi gửi email ngay. Lead time bên bạn bao lâu?','Lead time khoảng 30 ngày sau khi duyệt mẫu.','Our lead time is about 30 days after sample approval.'],
+['That\'s a bit long. Can you make it faster?','Hơi lâu. Làm nhanh hơn được không?','Nói sẽ kiểm tra với nhà máy và báo lại ngày mai.','Let me check with the factory and get back to you tomorrow.'],
+['OK. And what\'s your MOQ?','Được. MOQ bên bạn là bao nhiêu?','MOQ là 1.000 cái mỗi mẫu mã.','Our MOQ is 1,000 pieces per model.'],
+['Great, I\'m looking forward to your quotation.','Tốt, tôi chờ báo giá của bạn.','Hứa gửi báo giá trong 2 ngày, chào tạm biệt.','I\'ll send you the quotation within two days. Have a nice day!']]}
+];
+
+// Email: chủ đề + các dòng [Tiếng Việt, English]
+const EM=[
+{name:'Xác nhận đơn hàng',subj:'Order Confirmation – PO 4521',lines:[
+['Kính gửi ông Smith,','Dear Mr. Smith,'],
+['Cảm ơn ông về PO 4521 ngày 8 tháng 1.','Thank you for your PO 4521 dated January 8.'],
+['Chúng tôi xin xác nhận đơn hàng như sau:','We are pleased to confirm the order as follows:'],
+['Số lượng 3.500 cái, đơn giá 12,50 USD FOB, giao hàng ngày 20 tháng 2.','Quantity: 3,500 pcs. Unit price: USD 12.50 FOB. Delivery date: February 20.'],
+['Vui lòng cho chúng tôi biết nếu ông có câu hỏi nào.','Please let us know if you have any questions.'],
+['Trân trọng,','Best regards,']]},
+{name:'Báo trễ hàng',subj:'Delivery Update – PO 4521',lines:[
+['Kính gửi ông Smith,','Dear Mr. Smith,'],
+['Tôi viết thư này để thông báo PO 4521 sẽ bị trễ khoảng một tuần.','I am writing to inform you that PO 4521 will be delayed by about one week.'],
+['Nguyên nhân là nguyên liệu về muộn hơn dự kiến.','This is because the raw material arrived later than expected.'],
+['Để giảm ảnh hưởng, chúng tôi có thể giao 2.000 cái vào ngày 20/2 và 1.500 cái còn lại vào ngày 27/2.','To minimize the impact, we can ship 2,000 pcs on February 20 and the remaining 1,500 pcs on February 27.'],
+['Chúng tôi thành thật xin lỗi vì sự bất tiện này.','We sincerely apologize for the inconvenience.'],
+['Vui lòng cho chúng tôi biết phương án này có phù hợp không.','Please let us know if this plan works for you.'],
+['Trân trọng,','Best regards,']]},
+{name:'Gửi chứng từ giao hàng',subj:'Shipping Documents – PO 4521',lines:[
+['Kính gửi bà Brown,','Dear Ms. Brown,'],
+['Đính kèm là hóa đơn thương mại, phiếu đóng gói và bản nháp vận đơn của PO 4521.','Please find attached the commercial invoice, packing list and draft B/L for PO 4521.'],
+['Hàng đã đóng vào ngày 8/3, ETD là ngày 10/3.','The goods were loaded on March 8, and the ETD is March 10.'],
+['Vui lòng kiểm tra chứng từ và xác nhận trước ngày mai.','Kindly check the documents and confirm by tomorrow.'],
+['Chúng tôi sẽ gửi bộ chứng từ gốc sau khi nhận được thanh toán.','We will send the original documents once payment is received.'],
+['Cảm ơn và trân trọng,','Thank you and best regards,']]},
+{name:'Nhắc khách duyệt mẫu',subj:'Follow-up: Sample Approval – Model GH-210',lines:[
+['Chào John,','Hi John,'],
+['Tôi muốn hỏi thăm về mẫu chúng tôi gửi tuần trước.','I would like to follow up on the samples we sent last week.'],
+['Theo thông tin vận chuyển, mẫu đã được giao vào thứ Hai.','According to the tracking information, they were delivered on Monday.'],
+['Bạn có thể xác nhận mẫu trước thứ Sáu không?','Could you please approve the samples by Friday?'],
+['Như vậy chúng tôi mới kịp bắt đầu sản xuất hàng loạt cho ngày giao hàng.','This will allow us to start mass production in time for the delivery date.'],
+['Cảm ơn, mong sớm nhận được phản hồi.','Thanks, and I look forward to hearing from you.']]}
+];
+
+// Từ vựng: [English, IPA, Tiếng Việt, 中文]
+const V=[
+{name:'Chung',items:[
+['purchase order (PO)','/ˈpɝː.tʃəs ˈɔːr.dɚ/','đơn đặt hàng','采购订单'],
+['lead time','/ˈliːd taɪm/','thời gian sản xuất/giao','交期'],
+['MOQ','/ˌem.oʊˈkjuː/','số lượng đặt tối thiểu','最小起订量'],
+['quotation','/kwoʊˈteɪ.ʃən/','báo giá','报价'],
+['sample approval','/ˈsæm.pəl əˈpruː.vəl/','duyệt mẫu','样品确认'],
+['mass production','/mæs prəˈdʌk.ʃən/','sản xuất hàng loạt','量产'],
+['inspection','/ɪnˈspek.ʃən/','kiểm tra, kiểm hàng','检验'],
+['defect / NG','/ˈdiː.fekt/','lỗi, hàng hỏng','不良'],
+['rework','/riːˈwɝːk/','làm lại','返工'],
+['ETD / ETA','/ˌiː.tiːˈdiː/ /ˌiː.tiːˈeɪ/','ngày đi / ngày đến dự kiến','预计开船 / 到港'],
+['bill of lading (B/L)','/bɪl əv ˈleɪ.dɪŋ/','vận đơn','提单'],
+['certificate of origin (C/O)','/sɚˈtɪf.ə.kət əv ˈɔːr.ə.dʒɪn/','giấy chứng nhận xuất xứ','产地证'],
+['commercial invoice','/kəˈmɝː.ʃəl ˈɪn.vɔɪs/','hóa đơn thương mại','商业发票'],
+['packing list','/ˈpæk.ɪŋ lɪst/','phiếu đóng gói','装箱单'],
+['forwarder','/ˈfɔːr.wɚ.dɚ/','công ty giao nhận','货代'],
+['partial shipment','/ˈpɑːr.ʃəl ˈʃɪp.mənt/','giao hàng từng phần','分批出货']]},
+{name:'Đầu gậy golf',items:[
+['golf club head','/ɡɑːlf klʌb hed/','đầu gậy golf','高尔夫球头'],
+['iron head','/ˈaɪ.ɚn hed/','đầu gậy sắt','铁杆头'],
+['loft angle','/lɑːft ˈæŋ.ɡəl/','góc loft (độ nghiêng mặt gậy)','杆面倾角'],
+['lie angle','/laɪ ˈæŋ.ɡəl/','góc lie','着地角'],
+['hosel','/ˈhoʊ.zəl/','cổ gậy (chỗ cắm cán)','杆颈'],
+['CNC machining','/ˌsiː.enˈsiː məˈʃiː.nɪŋ/','gia công CNC','CNC加工'],
+['polishing','/ˈpɑː.lɪ.ʃɪŋ/','đánh bóng','抛光'],
+['plating','/ˈpleɪ.t̬ɪŋ/','mạ','电镀'],
+['heat treatment','/hiːt ˈtriːt.mənt/','nhiệt luyện','热处理'],
+['metal powder','/ˈmet̬.əl ˈpaʊ.dɚ/','bột kim loại','金属粉末']]},
+{name:'Điện tử',items:[
+['component','/kəmˈpoʊ.nənt/','linh kiện','元器件'],
+['PCB assembly','/ˌpiː.siːˈbiː əˈsem.bli/','lắp ráp bo mạch','PCB组装'],
+['functional test','/ˈfʌŋk.ʃən.əl test/','kiểm tra chức năng','功能测试'],
+['ESD protection','/ˌiː.esˈdiː prəˈtek.ʃən/','chống tĩnh điện','防静电'],
+['firmware','/ˈfɝːm.wer/','phần mềm nhúng','固件'],
+['yield rate','/jiːld reɪt/','tỷ lệ đạt','良率'],
+['shortage','/ˈʃɔːr.t̬ɪdʒ/','thiếu hụt (linh kiện)','缺料'],
+['burn-in test','/ˈbɝːn.ɪn test/','kiểm tra chạy lão hóa','老化测试']]},
+{name:'Nội thất',items:[
+['solid wood','/ˈsɑː.lɪd wʊd/','gỗ tự nhiên nguyên khối','实木'],
+['veneer','/vəˈnɪr/','gỗ lạng (veneer)','木皮'],
+['lacquer','/ˈlæk.ɚ/','sơn mài, sơn phủ','漆'],
+['finish','/ˈfɪn.ɪʃ/','lớp hoàn thiện bề mặt','表面处理'],
+['knock-down (KD)','/ˈnɑːk.daʊn/','tháo rời, lắp ráp sau','拆装'],
+['hardware','/ˈhɑːrd.wer/','phụ kiện kim loại (ốc, bản lề)','五金件'],
+['moisture content','/ˈmɔɪs.tʃɚ ˈkɑːn.tent/','độ ẩm gỗ','含水率'],
+['drop test','/drɑːp test/','kiểm tra thả rơi thùng','跌落测试']]}
+];
+
+// ---------- THÊM NỘI DUNG (gắn vào cuối để tiến độ cũ vẫn đúng) ----------
+const MORE={
+num:[
+['Hạn giao hàng là cuối tháng này.','交期是这个月底。','The delivery deadline is the end of this month.','deadline /ˈded.laɪn/'],
+['Tổng giá trị đơn hàng là 43.750 đô.','订单总金额是43750美元。','The total order amount is 43,750 dollars.','amount /əˈmaʊnt/'],
+['Mỗi thùng nặng 18 kg, kích thước 50 x 40 x 30 cm.','每箱重18公斤，尺寸50x40x30厘米。','Each carton weighs 18 kilograms and measures 50 by 40 by 30 centimeters.','weighs /weɪz/; kilograms /ˈkɪl.ə.ɡræmz/; measures /ˈmeʒ.ɚz/'],
+['Chúng tôi còn thiếu 120 cái so với số lượng đặt.','比订单数量还少120个。','We are 120 pieces short of the order quantity.','short of = thiếu so với'],
+['Thứ Ba tuần sau, ngày 13.','下周二，13号。','Next Tuesday, the 13th.','Tuesday /ˈtuːz.deɪ/; thirteenth /θɝːˈtiːnθ/'],
+['Tổng trọng lượng là 2,7 tấn.','总重量是2.7吨。','The gross weight is 2.7 tons.','gross weight /ɡroʊs weɪt/'],
+['Lô hàng này có 3 mã sản phẩm.','这批货有3个型号。','This shipment includes three models.','model /ˈmɑː.dəl/'],
+['Chúng tôi giao hàng mỗi tuần một lần, vào thứ Năm.','我们每周四出一次货。','We ship once a week, on Thursdays.','Thursday /ˈθɝːz.deɪ/']],
+po:[
+['PO này thiếu mã hàng và màu sắc.','这个PO缺少料号和颜色。','This PO is missing the part number and the color.','missing /ˈmɪs.ɪŋ/'],
+['Chúng tôi đề nghị chia đơn này thành hai lần giao.','我们建议这个订单分两批交货。','We suggest splitting this order into two shipments.','suggest /səɡˈdʒest/; splitting /ˈsplɪt̬.ɪŋ/'],
+['Vui lòng xác nhận điều khoản thanh toán là T/T 30 ngày.','请确认付款条件是T/T 30天。','Please confirm that the payment terms are T/T 30 days.','terms /tɝːmz/; T/T = telegraphic transfer'],
+['Đơn hàng này dùng nhãn và thùng của khách.','这个订单用客户的标签和纸箱。','This order uses the customer\'s labels and cartons.','labels /ˈleɪ.bəlz/'],
+['Khách đã hủy 500 cái của mã B.','客户取消了B款的500个。','The customer has canceled 500 pieces of model B.','canceled /ˈkæn.səld/'],
+['Đơn này có gấp không?','这个订单急吗？','Is this an urgent order?','urgent /ˈɝː.dʒənt/'],
+['Tôi đã nhập đơn hàng vào hệ thống.','我已经把订单录入系统了。','I have entered the order into our system.','system /ˈsɪs.təm/']],
+prog:[
+['Một máy bị hỏng, chúng tôi đang sửa.','有台机器坏了，我们正在修。','One of the machines broke down, and we are fixing it now.','broke down /broʊk daʊn/'],
+['Chúng tôi sẽ cố hết sức để giao đúng hạn.','我们会尽最大努力按时交货。','We will do our best to deliver on time.','deliver /dɪˈlɪv.ɚ/'],
+['Hàng đang ở công đoạn đánh bóng.','货物正在抛光工序。','The parts are now in the polishing process.','process /ˈprɑː.ses/'],
+['Dự kiến xong sản xuất trước thứ Tư tuần sau.','预计下周三前完成生产。','Production should be finished by next Wednesday.',''],
+['Bạn có chấp nhận giao bằng đường hàng không không? Ai chịu chi phí?','你们接受空运吗？费用谁承担？','Would you accept air shipment? Who will cover the cost?','cover the cost = chịu chi phí'],
+['Tôi sẽ gửi bảng tiến độ sản xuất mỗi thứ Hai.','我每周一会发生产进度表。','I will send you the production schedule every Monday.',''],
+['Mọi thứ đang đúng kế hoạch.','一切按计划进行。','Everything is going according to plan.','according to /əˈkɔːr.dɪŋ tə/']],
+qc:[
+['Nhân viên kiểm hàng của khách sẽ đến vào thứ Năm.','客户的验货员周四来。','The customer\'s inspector will come on Thursday.','inspector /ɪnˈspek.tɚ/'],
+['Lô hàng đã đạt kiểm tra cuối cùng.','这批货最终检验合格。','The shipment passed the final inspection.','final inspection /ˈfaɪ.nəl ɪnˈspek.ʃən/'],
+['Kích thước nằm trong dung sai.','尺寸在公差范围内。','The dimensions are within tolerance.','dimensions /dɪˈmen.ʃənz/; tolerance /ˈtɑː.lɚ.əns/'],
+['Màu hơi khác so với mẫu đã duyệt.','颜色和确认样有点差异。','The color is slightly different from the approved sample.','slightly /ˈslaɪt.li/'],
+['Chúng tôi đã có biện pháp khắc phục.','我们已经采取了纠正措施。','We have taken corrective action.','corrective action /kəˈrek.tɪv ˈæk.ʃən/'],
+['Bạn có thể gửi tiêu chuẩn kiểm tra cho chúng tôi không?','能把检验标准发给我们吗？','Could you send us your inspection standard?','standard /ˈstæn.dɚd/'],
+['Tôi đính kèm báo cáo kiểm tra.','附件是检验报告。','I have attached the inspection report.','']],
+ship:[
+['Bên giao nhận sẽ lấy hàng vào sáng mai.','货代明早来提货。','The forwarder will pick up the goods tomorrow morning.','forwarder /ˈfɔːr.wɚ.dɚ/'],
+['Tàu bị trễ hai ngày.','船延误了两天。','The vessel is delayed by two days.',''],
+['Hàng đã thông quan.','货物已经清关了。','The goods have cleared customs.','customs /ˈkʌs.təmz/'],
+['Vui lòng cung cấp thông tin người nhận hàng.','请提供收货人信息。','Please provide the consignee information.','consignee /ˌkɑːn.saɪˈniː/'],
+['Điều kiện giao hàng là FOB Thành phố Hồ Chí Minh.','贸易条款是FOB胡志明市。','The shipping term is FOB Ho Chi Minh City.',''],
+['Đây là hàng xuất khẩu tại chỗ.','这是就地出口。','This is an on-the-spot export.','on-the-spot export = xuất khẩu tại chỗ'],
+['Chúng tôi sẽ gửi số container và số seal.','我们会发柜号和封条号。','We will send you the container number and the seal number.','seal /siːl/']],
+call:[
+['Xin lỗi, đường truyền không tốt.','不好意思，信号不好。','Sorry, the connection is bad.','connection /kəˈnek.ʃən/'],
+['Bạn có thể đánh vần giúp tôi không?','你能拼一下吗？','Could you spell that for me, please?','spell /spel/'],
+['Hôm nay chúng ta bàn ba việc.','今天我们讨论三件事。','We have three things to discuss today.','discuss /dɪˈskʌs/'],
+['Tôi xin tóm tắt lại những gì chúng ta đã thống nhất.','我总结一下我们达成的共识。','Let me summarize what we have agreed on.','summarize /ˈsʌm.ə.raɪz/'],
+['Tôi sẽ gọi lại cho bạn sau 10 phút.','我10分钟后给你回电话。','I\'ll call you back in ten minutes.',''],
+['Anh ấy đang bận, bạn có muốn để lại lời nhắn không?','他现在不方便，你要留言吗？','He\'s not available right now. Would you like to leave a message?','available /əˈveɪ.lə.bəl/'],
+['Hẹn gặp lại ở cuộc họp tuần sau.','下周会议见。','See you at next week\'s meeting.','']],
+job:[
+['Tôi đang tìm cơ hội mới để phát triển nghề nghiệp.','我在寻找新的职业发展机会。','I am looking for a new opportunity to grow in my career.','opportunity /ˌɑː.pɚˈtuː.nə.t̬i/; career /kəˈrɪr/'],
+['Khi đơn hàng bị trễ, tôi báo khách sớm và đưa ra phương án.','订单延误时，我会尽早通知客户并提出方案。','When an order is delayed, I inform the customer early and offer a solution.','solution /səˈluː.ʃən/'],
+['Tôi làm việc tốt dưới áp lực.','我能在压力下工作。','I can work well under pressure.','pressure /ˈpreʃ.ɚ/'],
+['Mức lương mong muốn của tôi là 20 triệu đồng.','我的期望薪资是2000万越盾。','My expected salary is 20 million dong.','salary /ˈsæl.ɚ.i/'],
+['Tôi có thể bắt đầu làm một tháng sau khi nhận thư mời.','收到录用通知一个月后我可以入职。','I can start one month after receiving the offer.','offer /ˈɑː.fɚ/'],
+['Anh/chị có thể cho tôi biết thêm về vị trí này không?','能多介绍一下这个职位吗？','Could you tell me more about this position?','position /pəˈzɪʃ.ən/']]
+};
+T.forEach(t=>t.items.push(...(MORE[t.id]||[])));
+T.push(
+{id:'pay',name:'Thanh toán',items:[
+['Chúng tôi đã gửi invoice, vui lòng thanh toán trước ngày 25.','我们已发发票，请在25号前付款。','We have sent the invoice. Please make the payment by the 25th.','payment /ˈpeɪ.mənt/'],
+['Khoản thanh toán cho PO 4521 đã quá hạn 10 ngày.','PO 4521的款项已逾期10天。','The payment for PO 4521 is ten days overdue.','overdue /ˌoʊ.vɚˈduː/'],
+['Bạn có thể gửi chứng từ chuyển tiền không?','你能发一下水单吗？','Could you send us the bank slip?','bank slip /bæŋk slɪp/'],
+['Chúng tôi đã nhận được tiền cọc 30%.','我们已收到30%定金。','We have received the 30 percent deposit.','deposit /dɪˈpɑː.zɪt/'],
+['70% còn lại thanh toán trước khi giao hàng.','余款70%出货前付清。','The 70 percent balance is due before shipment.','balance /ˈbæl.əns/; due /duː/'],
+['Số tiền nhận được thiếu 35 đô, có thể do phí ngân hàng.','收到的金额少了35美元，可能是银行手续费。','We received 35 dollars less, probably because of bank charges.','probably /ˈprɑː.bə.bli/; charges /ˈtʃɑːr.dʒɪz/'],
+['Phí ngân hàng bên nào bên đó chịu.','银行费用各自承担。','Each party pays its own bank charges.','party /ˈpɑːr.t̬i/'],
+['Vui lòng kiểm tra lại thông tin tài khoản trên invoice.','请核对发票上的银行账户信息。','Please double-check the bank account details on the invoice.','double-check /ˌdʌb.əlˈtʃek/; details /ˈdiː.teɪlz/'],
+['Khi nào bên bạn có thể chuyển khoản?','你们什么时候可以付款？','When can you make the transfer?','transfer /ˈtræns.fɝː/'],
+['Chúng tôi sẽ lập giấy báo có cho số tiền chênh lệch.','我们会为差额开贷项通知单。','We will issue a credit note for the difference.','issue /ˈɪʃ.uː/; credit note /ˈkred.ɪt noʊt/']]},
+{id:'price',name:'Báo giá & đàm phán',items:[
+['Cảm ơn yêu cầu báo giá của bạn.','感谢您的询价。','Thank you for your inquiry.','inquiry /ˈɪŋ.kwɚ.i/'],
+['Báo giá này có hiệu lực 30 ngày.','此报价有效期30天。','This quotation is valid for 30 days.','valid /ˈvæl.ɪd/'],
+['Giá đã gồm đóng gói nhưng chưa gồm cước vận chuyển.','价格含包装，不含运费。','The price includes packaging but not freight.','includes /ɪnˈkluːdz/; freight /freɪt/'],
+['Giá này hơi cao so với ngân sách của chúng tôi.','这个价格比我们的预算高一些。','This price is a bit higher than our budget.','budget /ˈbʌdʒ.ɪt/'],
+['Nếu đặt 10.000 cái, chúng tôi có thể giảm 5%.','如果订10000个，我们可以优惠5%。','If you order 10,000 pieces, we can give you a 5 percent discount.','discount /ˈdɪs.kaʊnt/'],
+['Đây là giá tốt nhất chúng tôi có thể đưa ra.','这是我们能给的最好价格了。','This is the best price we can offer.',''],
+['Giá nguyên liệu tăng 8%, nên chúng tôi phải điều chỉnh giá.','原材料涨了8%，所以我们必须调价。','Material costs have gone up by 8 percent, so we need to adjust our price.','adjust /əˈdʒʌst/'],
+['Bạn có thể cho biết giá mục tiêu không?','可以告诉我们目标价吗？','Could you share your target price?','target /ˈtɑːr.ɡɪt/'],
+['Mỗi bên nhường một chút được không?','我们各让一步可以吗？','Can we meet halfway?','halfway /ˌhæfˈweɪ/'],
+['Tôi cần hỏi ý kiến quản lý trước khi xác nhận.','我需要先请示经理再确认。','I need to check with my manager before I confirm.','manager /ˈmæn.ɪ.dʒɚ/']]},
+{id:'supp',name:'Nguyên liệu & nhà cung cấp',items:[
+['Chúng tôi cần đặt thêm 500 kg bột kim loại.','我们需要再订500公斤金属粉。','We need to order another 500 kilograms of metal powder.','powder /ˈpaʊ.dɚ/'],
+['Khi nào nguyên liệu đến được nhà máy?','原材料什么时候能到工厂？','When can the material arrive at our factory?',''],
+['Vui lòng gửi COA kèm lô hàng.','请随货附上材质分析证书。','Please send the COA with the shipment.','COA = certificate of analysis /əˈnæl.ə.sɪs/'],
+['Lô nguyên liệu này không đạt thông số kỹ thuật.','这批原材料不符合规格。','This batch of material does not meet our specification.','batch /bætʃ/; specification /ˌspes.ə.fəˈkeɪ.ʃən/'],
+['Chúng tôi đang thiếu linh kiện, ảnh hưởng đến sản xuất.','我们缺料，影响生产。','We are short of components, and it is affecting production.','affecting /əˈfek.tɪŋ/'],
+['Bạn có thể giao gấp trong tuần này không?','这周能加急送货吗？','Can you expedite the delivery this week?','expedite /ˈek.spə.daɪt/'],
+['Tồn kho nguyên liệu chỉ đủ dùng 5 ngày.','原材料库存只够用5天。','Our material stock will only last five days.','stock /stɑːk/; last /læst/'],
+['Chúng tôi cần tìm nhà cung cấp thay thế.','我们需要找替代供应商。','We need to find an alternative supplier.','alternative /ɑːlˈtɝː.nə.t̬ɪv/; supplier /səˈplaɪ.ɚ/'],
+['Hàng nhập khẩu đang chờ thông quan.','进口货物正在等待清关。','The imported goods are waiting for customs clearance.','clearance /ˈklɪr.əns/']]},
+{id:'small',name:'Chào hỏi & xã giao',items:[
+['Rất vui được gặp bạn.','很高兴见到你。','Nice to meet you.',''],
+['Chuyến bay của bạn thế nào?','你的航班怎么样？','How was your flight?',''],
+['Đây là lần đầu bạn đến Việt Nam phải không?','这是你第一次来越南吗？','Is this your first time in Vietnam?',''],
+['Để tôi giới thiệu quản lý sản xuất của chúng tôi.','我来介绍一下我们的生产经理。','Let me introduce our production manager.','introduce /ˌɪn.trəˈduːs/'],
+['Để tôi dẫn bạn đi tham quan nhà máy.','我带你参观一下工厂。','Let me show you around our factory.','show you around = dẫn đi tham quan'],
+['Bạn có muốn uống cà phê không?','你想喝咖啡吗？','Would you like some coffee?',''],
+['Chúc bạn cuối tuần vui vẻ.','祝你周末愉快。','Have a nice weekend.',''],
+['Mong được hợp tác lâu dài với bạn.','期待和你长期合作。','We look forward to a long-term partnership with you.','long-term /ˌlɑːŋˈtɝːm/; partnership /ˈpɑːrt.nɚ.ʃɪp/'],
+['Cảm ơn bạn đã luôn ủng hộ.','感谢你一直以来的支持。','Thank you for your continued support.','continued /kənˈtɪn.juːd/; support /səˈpɔːrt/']]},
+{id:'mailp',name:'Câu email thường dùng',items:[
+['Cảm ơn email của bạn.','谢谢你的邮件。','Thank you for your email.',''],
+['Xin lỗi vì trả lời muộn.','抱歉回复晚了。','Sorry for the late reply.','reply /rɪˈplaɪ/'],
+['Như đã trao đổi qua điện thoại, chúng tôi sẽ giao vào thứ Sáu.','如电话沟通，我们周五出货。','As discussed on the phone, we will ship on Friday.','discussed /dɪˈskʌst/'],
+['Tôi viết thư để hỏi về tình trạng đơn hàng.','我写信是想询问订单状态。','I am writing to ask about the status of our order.','status /ˈsteɪ.t̬əs/'],
+['Vui lòng xem file đính kèm.','请查看附件。','Please see the attached file.',''],
+['Bạn có thể xác nhận đã nhận được email này không?','能确认收到这封邮件吗？','Could you confirm that you have received this email?',''],
+['Tôi xin nhắc lại email trước của tôi.','跟进一下我之前的邮件。','I would like to follow up on my previous email.','previous /ˈpriː.vi.əs/'],
+['Vui lòng trả lời trước 5 giờ chiều mai.','请在明天下午5点前回复。','Please reply by 5 p.m. tomorrow.',''],
+['Nếu có câu hỏi gì, cứ liên hệ với tôi.','如有问题，请随时联系我。','If you have any questions, please feel free to contact me.','feel free /fiːl friː/'],
+['Mong sớm nhận được phản hồi của bạn.','期待您的回复。','I look forward to hearing from you.','']]},
+{id:'golf',name:'Ngành: đầu gậy golf',items:[
+['Đầu gậy được in 3D từ bột thép không gỉ.','球头是用不锈钢粉3D打印的。','The club heads are 3D printed from stainless steel powder.','stainless steel /ˌsteɪn.ləs ˈstiːl/'],
+['Sau khi in, sản phẩm được nhiệt luyện rồi gia công CNC.','打印后产品经过热处理再CNC加工。','After printing, the parts are heat-treated and then CNC machined.','heat-treated /ˈhiːt ˌtriː.t̬ɪd/; machined /məˈʃiːnd/'],
+['Trọng lượng đầu gậy phải trong khoảng cộng trừ 1 gram.','球头重量公差要在正负1克内。','The head weight must be within plus or minus one gram.','plus or minus /plʌs ɔːr ˈmaɪ.nəs/'],
+['Góc loft của gậy số 7 là 34 độ.','7号铁的杆面倾角是34度。','The loft angle of the 7-iron is 34 degrees.','degrees /dɪˈɡriːz/'],
+['Khách yêu cầu khắc laser logo ở mặt sau.','客户要求背面镭雕logo。','The customer requires a laser-engraved logo on the back.','engraved /ɪnˈɡreɪvd/'],
+['Bề mặt cần đánh bóng gương.','表面需要镜面抛光。','The surface needs a mirror polish.','mirror /ˈmɪr.ɚ/; polish /ˈpɑː.lɪʃ/'],
+['Mỗi đầu gậy được cho vào túi riêng.','每个球头单独装袋。','Each club head is packed in its own bag.',''],
+['Chúng tôi có 6 máy in 3D kim loại.','我们有6台金属3D打印机。','We have six metal 3D printers.','printers /ˈprɪn.t̬ɚz/']]},
+{id:'elec',name:'Ngành: điện tử',items:[
+['Linh kiện này đang hết hàng trên toàn cầu.','这个元器件全球缺货。','This component is out of stock worldwide.','worldwide /ˌwɝːldˈwaɪd/'],
+['Thời gian giao linh kiện này là 12 tuần.','这个元器件交期是12周。','The lead time for this component is 12 weeks.',''],
+['Bạn có chấp nhận linh kiện thay thế không?','你们接受替代料吗？','Will you accept an alternative component?',''],
+['Tất cả sản phẩm đã qua kiểm tra chức năng 100%.','所有产品都经过100%功能测试。','All products have passed a 100 percent functional test.','functional /ˈfʌŋk.ʃən.əl/'],
+['Tỷ lệ đạt của dây chuyền là 98,5%.','产线良率是98.5%。','The yield rate of the line is 98.5 percent.','yield /jiːld/'],
+['Vui lòng gửi BOM mới nhất.','请发最新的BOM。','Please send the latest BOM.','BOM = bill of materials'],
+['Sản phẩm phải đóng trong túi chống tĩnh điện.','产品必须用防静电袋包装。','The products must be packed in anti-static bags.','anti-static /ˌæn.t̬iˈstæt̬.ɪk/'],
+['Phiên bản firmware này có lỗi, chúng tôi cần cập nhật.','这个固件版本有问题，需要升级。','This firmware version has a bug, so we need to update it.','firmware /ˈfɝːm.wer/']]},
+{id:'furn',name:'Ngành: nội thất',items:[
+['Sản phẩm làm từ gỗ cao su, sơn PU.','产品是橡胶木，PU漆。','The product is made of rubberwood with a PU finish.','rubberwood /ˈrʌb.ɚ.wʊd/; finish /ˈfɪn.ɪʃ/'],
+['Độ ẩm gỗ phải dưới 12%.','木材含水率必须低于12%。','The moisture content of the wood must be below 12 percent.','moisture /ˈmɔɪs.tʃɚ/'],
+['Hàng đóng dạng tháo rời, kèm hướng dẫn lắp ráp.','产品拆装包装，附安装说明。','The items are packed knock-down with assembly instructions.','assembly /əˈsem.bli/; instructions /ɪnˈstrʌk.ʃənz/'],
+['Thùng phải qua kiểm tra thả rơi.','纸箱必须通过跌落测试。','The cartons must pass the drop test.',''],
+['Một container 40 feet chứa được 180 bộ.','一个40尺柜能装180套。','One 40-foot container can hold 180 sets.',''],
+['Màu sơn phải khớp với bảng màu đã duyệt.','漆色要和确认的色板一致。','The paint color must match the approved color panel.','match /mætʃ/; panel /ˈpæn.əl/'],
+['Gỗ có chứng nhận FSC.','木材有FSC认证。','The wood is FSC certified.','certified /ˈsɝː.t̬ə.faɪd/'],
+['Bản lề và ốc vít được đóng gói riêng.','合页和螺丝单独包装。','The hinges and screws are packed separately.','hinges /ˈhɪn.dʒɪz/; separately /ˈsep.ɚ.ət.li/']]}
+);
+RP.push(
+{name:'Nhắc khách thanh toán',turns:[
+['Hello, this is Mark from accounts.','Xin chào, tôi là Mark bên kế toán.','Chào lại, nói bạn gọi về khoản thanh toán của invoice 2311.','Hi Mark, I\'m calling about the payment for invoice 2311.'],
+['Oh, I thought we already paid it.','Ồ, tôi tưởng chúng tôi đã trả rồi.','Nói chưa nhận được, đã quá hạn một tuần.','We haven\'t received it yet. It is one week overdue.'],
+['Let me check... It looks like it\'s scheduled for Friday.','Để tôi xem... Có vẻ lịch chuyển là thứ Sáu.','Cảm ơn, nhờ gửi chứng từ chuyển tiền sau khi chuyển.','Thank you. Could you send me the bank slip after the transfer?'],
+['Sure, no problem.','Được, không vấn đề gì.','Nhắc phí ngân hàng bên họ thì họ chịu.','Also, please note that the bank charges on your side are paid by you.'],
+['Understood. Anything else?','Hiểu rồi. Còn gì nữa không?','Nói không còn gì, cảm ơn, chúc một ngày tốt lành.','No, that\'s all. Thank you, and have a nice day.']]},
+{name:'Khách đến thăm nhà máy',turns:[
+['Hi, nice to finally meet you in person!','Chào, cuối cùng cũng được gặp trực tiếp!','Đáp lại, rồi hỏi chuyến bay thế nào.','Nice to meet you too! How was your flight?'],
+['It was long, but fine. Thanks.','Bay lâu nhưng ổn. Cảm ơn.','Mời uống cà phê trước khi đi tham quan nhà máy.','Would you like some coffee before I show you around the factory?'],
+['Yes, please. How many printers do you have?','Có, cảm ơn. Bên bạn có bao nhiêu máy in?','Nói có 6 máy in 3D kim loại.','We have six metal 3D printers.'],
+['What is your monthly capacity?','Công suất mỗi tháng là bao nhiêu?','Nói để quản lý sản xuất giải thích chi tiết, giới thiệu anh ấy.','Our production manager will explain the details. Let me introduce him.'],
+['Great. I\'d also like to see your QC area.','Tốt. Tôi cũng muốn xem khu QC.','Đồng ý, sẽ qua khu QC sau khu sản xuất.','Of course. We will go to the QC area after the production area.']]},
+{name:'Khách ép giá',turns:[
+['Your price is 10 percent higher than other suppliers.','Giá bên bạn cao hơn nhà cung cấp khác 10%.','Nói bạn hiểu, nhưng chất lượng ổn định và luôn giao đúng hạn.','I understand. But our quality is stable, and we always deliver on time.'],
+['I understand, but I need a better price.','Tôi hiểu, nhưng tôi cần giá tốt hơn.','Hỏi khách dự định đặt bao nhiêu cái mỗi năm.','How many pieces do you plan to order per year?'],
+['About 50,000 pieces.','Khoảng 50.000 cái.','Với số lượng đó có thể giảm 3%.','For that quantity, we can offer a 3 percent discount.'],
+['Can you make it 5 percent?','Giảm 5% được không?','Nói cần hỏi quản lý, ngày mai trả lời.','I need to check with my manager. I\'ll get back to you tomorrow.'],
+['OK, I\'ll wait for your answer.','Được, tôi chờ câu trả lời.','Cảm ơn, hứa gửi báo giá mới qua email.','Thank you. I\'ll send you the revised quotation by email.']]}
+);
+EM.push(
+{name:'Nhắc thanh toán',subj:'Payment Reminder – Invoice 2311',lines:[
+['Kính gửi ông Lee,','Dear Mr. Lee,'],
+['Hy vọng ông vẫn khỏe.','I hope you are doing well.'],
+['Đây là email nhắc nhẹ rằng invoice 2311 trị giá 18.600 USD đã đến hạn ngày 5/12.','This is a friendly reminder that Invoice 2311 for USD 18,600 was due on December 5.'],
+['Theo sổ sách của chúng tôi, khoản này chưa được nhận.','According to our records, we have not received this payment yet.'],
+['Nếu ông đã thanh toán, vui lòng gửi chúng tôi chứng từ chuyển tiền.','If you have already paid, please send us the bank slip.'],
+['Cảm ơn sự hợp tác của ông.','Thank you for your cooperation.'],
+['Trân trọng,','Best regards,']]},
+{name:'Trả lời khiếu nại chất lượng',subj:'RE: Quality Issue – Lot 1107',lines:[
+['Chào Sarah,','Hi Sarah,'],
+['Cảm ơn bạn đã báo cho chúng tôi, chúng tôi rất xin lỗi về vấn đề này.','Thank you for letting us know, and we are very sorry about this issue.'],
+['Chúng tôi đã kiểm tra hàng còn lại và tìm ra nguyên nhân gốc.','We have checked our remaining stock and found the root cause.'],
+['Vết trầy xảy ra trong quá trình đóng gói.','The scratches happened during the packing process.'],
+['Từ nay, mỗi sản phẩm sẽ được cho vào túi xốp riêng.','From now on, each part will be packed in its own foam bag.'],
+['Chúng tôi sẽ thay 50 cái lỗi trong lô hàng tới, miễn phí.','We will replace the 50 defective pieces in the next shipment, free of charge.'],
+['Trân trọng,','Best regards,']]},
+{name:'Gửi báo giá',subj:'Quotation for Golf Iron Heads',lines:[
+['Chào Tom,','Hi Tom,'],
+['Cảm ơn yêu cầu báo giá của bạn.','Thank you for your inquiry.'],
+['Vui lòng xem báo giá đính kèm cho 5.000 đầu gậy sắt.','Please find attached our quotation for 5,000 iron heads.'],
+['Giá là FOB Thành phố Hồ Chí Minh, có hiệu lực 30 ngày.','The prices are FOB Ho Chi Minh City and valid for 30 days.'],
+['Thời gian sản xuất khoảng 30 ngày sau khi duyệt mẫu.','The lead time is about 30 days after sample approval.'],
+['Nếu cần thêm thông tin, cứ liên hệ với tôi.','If you need more information, please feel free to contact me.'],
+['Trân trọng,','Best regards,']]},
+{name:'Giục nhà cung cấp giao gấp',subj:'Urgent: Material Delivery',lines:[
+['Chào Wang,','Hi Wang,'],
+['Chúng tôi cần gấp 500 kg bột kim loại cho một đơn hàng mới.','We urgently need 500 kg of metal powder for a new order.'],
+['Tồn kho hiện tại chỉ đủ dùng 5 ngày.','Our current stock will only last five days.'],
+['Bạn có thể giao trong tuần này không?','Could you deliver the material this week?'],
+['Vui lòng gửi kèm COA và packing list.','Please include the COA and packing list.'],
+['Cảm ơn bạn đã hỗ trợ.','Thank you for your support.'],
+['Trân trọng,','Best regards,']]}
+);
+
+// ---------- TÌNH HUỐNG XỬ LÝ ----------
+// steps: [mục đích bước (VN), câu tiếng Việt, câu tiếng Anh]
+const SC=[
+{name:'Báo trễ hàng do máy hỏng',
+ctx:'PO 4521 gồm 3.000 đầu gậy, hẹn giao ngày 20/1. Hôm nay 12/1, một máy in 3D hỏng bộ phận laser, phải chờ linh kiện 4 ngày. Đã làm xong 1.800 cái. Bạn chủ động gọi cho khách (ông Smith) trước khi khách hỏi.',
+steps:[
+['Mở đầu, nói lý do gọi','Chào ông Smith, tôi gọi để cập nhật tình hình PO 4521.','Hi Mr. Smith, I\'m calling to give you an update on PO 4521.'],
+['Báo tin xấu rõ ràng','Rất tiếc, đơn hàng có thể giao trễ khoảng bốn ngày.','Unfortunately, our delivery may be about four days late.'],
+['Nguyên nhân ngắn gọn','Một máy in bị hỏng bộ phận laser, và chúng tôi đang chờ linh kiện thay thế.','One of our printers has a problem with its laser unit, and we are waiting for the spare part.'],
+['Phần đã làm được','Đến nay chúng tôi đã hoàn thành 1.800 trên 3.000 cái.','So far, we have finished 1,800 out of 3,000 pieces.'],
+['Đưa phương án','Chúng tôi có thể giao 1.800 cái đúng ngày 20/1, và 1.200 cái còn lại vào ngày 24/1.','We can ship the 1,800 pieces on January 20th as planned, and the remaining 1,200 pieces on January 24th.'],
+['Hành động để giảm trễ','Trong lúc đó, các máy khác đang chạy thêm ca để rút ngắn thời gian trễ.','Meanwhile, our other printers are running extra shifts to reduce the delay.'],
+['Hỏi ý kiến, hẹn cập nhật','Ông thấy phương án này được không? Tôi sẽ cập nhật cho ông mỗi ngày cho đến khi giao hàng.','Would this plan work for you? I will update you every day until the goods are shipped.']],
+tips:['Báo tin xấu càng sớm càng tốt, đừng để khách tự phát hiện.','Luôn kèm con số cụ thể: đã xong bao nhiêu, trễ mấy ngày.','Không chỉ xin lỗi, phải có phương án: giao từng phần, tăng ca.','Kết thúc bằng câu hỏi để khách chọn, và hẹn lịch cập nhật.'],
+hard:'unfortunately /ʌnˈfɔːr.tʃən.ət.li/; spare part /sper pɑːrt/; meanwhile /ˈmiːn.waɪl/; shifts /ʃɪfts/'},
+{name:'Báo cáo kết quả xử lý khiếu nại',
+ctx:'Tuần trước khách (Sarah) báo 50/1.000 đầu gậy lô 1107 bị trầy. Bạn và QC đã điều tra: các đầu gậy bị đóng chung một túi nên cọ vào nhau khi vận chuyển. Đã đổi sang túi riêng từng cái và thêm bước kiểm tra trước khi đóng thùng. Hôm nay họp online để báo cáo.',
+cust:['So, what did you find out about the scratches?','Vậy bên bạn tìm ra gì về vết trầy rồi?'],
+steps:[
+['Xin lỗi lại','Trước hết, một lần nữa chúng tôi xin lỗi về vấn đề vết trầy.','First of all, we apologize again for the scratch problem.'],
+['Nguyên nhân gốc','Chúng tôi đã tìm ra nguyên nhân gốc: các đầu gậy được đóng chung một túi nên cọ vào nhau khi vận chuyển.','We have found the root cause. The heads were packed together in one bag, so they rubbed against each other during transport.'],
+['Khắc phục ngay','Từ tuần này, mỗi đầu gậy được cho vào một túi xốp riêng.','Starting this week, each head is packed in its own foam bag.'],
+['Phòng ngừa','Chúng tôi cũng thêm một bước kiểm tra ngoại quan ngay trước khi cho hàng vào thùng.','We have also added a visual inspection right before the parts go into the carton.'],
+['Xử lý hàng lỗi','Chúng tôi sẽ thay 50 cái lỗi miễn phí trong lô hàng tới.','We will replace the 50 defective pieces free of charge in the next shipment.'],
+['Tài liệu','Tôi sẽ gửi báo cáo 8D đầy đủ kèm hình ảnh trong hôm nay.','I will send you the full 8D report with photos today.'],
+['Hỏi phản hồi','Bạn có câu hỏi gì về các biện pháp này không?','Do you have any questions about these actions?']],
+tips:['Thứ tự báo cáo lỗi: nguyên nhân → khắc phục → phòng ngừa → xử lý hàng lỗi → tài liệu.','Nêu nguyên nhân thật và cụ thể, tránh đổ lỗi chung chung cho công nhân.','Phân biệt khắc phục (corrective) là sửa cái đang sai, phòng ngừa (preventive) là để không lặp lại.','Luôn có bằng chứng đi kèm: ảnh, báo cáo 8D.'],
+hard:'apologize /əˈpɑː.lə.dʒaɪz/; rubbed /rʌbd/; transport /ˈtræns.pɔːrt/; visual /ˈvɪʒ.u.əl/'},
+{name:'Khách nhận thiếu hàng',
+ctx:'Khách báo chỉ nhận được 950 cái, nhưng packing list ghi 1.000. Bạn kiểm tra ảnh đóng hàng: một thùng 50 cái bị bỏ sót, vẫn còn ở kho nhà máy. Lỗi thuộc về bên bạn.',
+cust:['We received only 950 pieces, but the packing list says 1,000. Can you explain?','Chúng tôi chỉ nhận 950 cái, nhưng packing list ghi 1.000. Bạn giải thích được không?'],
+steps:[
+['Cảm ơn, nhận lỗi','Cảm ơn bạn đã báo cho chúng tôi. Đây là lỗi của chúng tôi, rất xin lỗi.','Thank you for letting us know. This was our mistake, and we are very sorry.'],
+['Đã kiểm tra gì','Chúng tôi đã kiểm tra lại hồ sơ và ảnh đóng hàng.','We checked our loading records and photos.'],
+['Nguyên nhân','Một thùng 50 cái bị bỏ sót và vẫn còn trong kho của chúng tôi.','One carton of 50 pieces was left behind and is still in our warehouse.'],
+['Giải pháp, ai chịu phí','Chúng tôi sẽ gửi thùng này bằng chuyển phát nhanh vào ngày mai, chi phí do chúng tôi chịu.','We will send this carton by express courier tomorrow, at our cost.'],
+['Thông tin theo dõi','Tôi sẽ gửi số tracking cho bạn ngay khi có.','I will send you the tracking number as soon as I have it.'],
+['Phòng ngừa','Từ nay, chúng tôi sẽ đếm số thùng hai lần và chụp ảnh trước khi đóng cửa container.','From now on, we will count the cartons twice and take photos before closing the container.']],
+tips:['Khi lỗi là của mình, nhận ngay. Khách sẽ tin bạn hơn.','Chi phí khắc phục do bên có lỗi chịu, nói rõ "at our cost".','Cho khách thông tin theo dõi được (số tracking).','Kết thúc bằng thay đổi quy trình để khách yên tâm.'],
+hard:'mistake /mɪˈsteɪk/; warehouse /ˈwer.haʊs/; courier /ˈkʊr.i.ɚ/'},
+{name:'Khách muốn giao sớm hơn',
+ctx:'Khách muốn đưa ngày giao 5.000 cái từ 28/2 lên 15/2. Bạn kiểm tra với nhà máy: nếu tăng ca chỉ kịp 3.000 cái vào 15/2, phần còn lại giữ lịch cũ. Cần khách xác nhận trước thứ Sáu để chuẩn bị nguyên liệu và người.',
+cust:['Our sales are better than expected. Can you deliver all 5,000 pieces by February 15th instead of the 28th?','Hàng bán chạy hơn dự kiến. Bạn giao đủ 5.000 cái trước 15/2 thay vì 28/2 được không?'],
+steps:[
+['Ghi nhận tích cực','Doanh số tốt thật là tin vui, và chúng tôi muốn hỗ trợ bạn hết mức.','That\'s great news about your sales, and we want to support you as much as we can.'],
+['Nói thật về năng lực','Tôi đã kiểm tra với nhà máy. Với năng lực hiện tại, giao đủ 5.000 cái trước 15/2 là không khả thi.','I have checked with the factory. With our current capacity, delivering all 5,000 pieces by February 15th is not possible.'],
+['Phương án tốt nhất','Nếu tăng ca, chúng tôi có thể giao 3.000 cái vào ngày 15/2.','If we work overtime, we can ship 3,000 pieces on February 15th.'],
+['Phần còn lại','2.000 cái còn lại sẽ giao vào ngày 28/2 như kế hoạch ban đầu.','The other 2,000 pieces will be shipped on February 28th as originally planned.'],
+['Điều kiện và hạn chót','Để kịp, chúng tôi cần bạn xác nhận trước thứ Sáu này để sắp xếp nguyên liệu và nhân lực.','To make this work, we need your confirmation by this Friday so we can arrange materials and workers.'],
+['Hỏi lại','Phương án này có đáp ứng được nhu cầu của bạn không?','Would this plan meet your needs?']],
+tips:['Không hứa điều không làm được. Nói "không khả thi" lịch sự nhưng rõ ràng, rồi đưa phương án ngay.','Đưa điều kiện và hạn chót để khách quyết nhanh.','Dùng "as originally planned" để nhắc mốc cũ.'],
+hard:'capacity /kəˈpæs.ə.t̬i/; originally /əˈrɪdʒ.ən.əl.i/; arrange /əˈreɪndʒ/'},
+{name:'Thông báo tăng giá',
+ctx:'Giá bột kim loại tăng 12% từ tháng 1. Công ty quyết định tăng giá bán 5% cho các PO đặt từ 1/3, còn PO đã đặt trước đó giữ giá cũ. Bạn gọi báo khách trước, sau đó mới gửi thư chính thức.',
+steps:[
+['Mở đầu, cảm ơn','Cảm ơn bạn đã luôn ủng hộ. Hôm nay tôi muốn trao đổi một việc quan trọng về giá.','Thank you for your continued support. Today I\'d like to discuss an important matter about pricing.'],
+['Lý do','Từ tháng 1, giá bột kim loại đã tăng 12%.','Since January, the cost of metal powder has increased by 12 percent.'],
+['Mình đã chia sẻ gánh nặng','Chúng tôi đã cố cắt giảm chi phí nội bộ để tự chịu phần lớn mức tăng này.','We have tried to reduce our internal costs to absorb most of this increase.'],
+['Quyết định cụ thể','Tuy nhiên, chúng tôi cần tăng giá 5%, áp dụng cho các PO đặt từ ngày 1/3.','However, we need to adjust our price by 5 percent for POs placed from March 1st.'],
+['Giữ quyền lợi cho khách','Tất cả PO đặt trước ngày đó vẫn giữ giá hiện tại.','All POs placed before that date will keep the current price.'],
+['Bước tiếp theo','Tôi sẽ gửi thư thông báo chính thức và bảng giá mới trong tuần này.','I will send you an official notice and the new price list this week.'],
+['Mở đường trao đổi','Nếu bạn có lo ngại gì, chúng ta có thể bàn thêm.','If you have any concerns, we are happy to discuss them further.']],
+tips:['Báo tăng giá luôn kèm lý do khách kiểm chứng được, ví dụ giá nguyên liệu.','Cho thấy mình đã gánh một phần (absorb).','Nêu rõ ngày áp dụng, giữ giá cũ cho đơn đã đặt.','Gọi điện trước, gửi văn bản chính thức sau.'],
+hard:'pricing /ˈpraɪ.sɪŋ/; internal /ɪnˈtɝː.nəl/; absorb /əbˈzɔːrb/; concerns /kənˈsɝːnz/'},
+{name:'Báo cáo tiến độ trong họp tuần',
+ctx:'Họp online thứ Hai hằng tuần với khách. Tình hình: PO 4521 đã giao xong tuần trước. PO 4530 (2.000 cái) đang đánh bóng, xong khoảng 70%, kịp giao 25/1. PO 4538 mới nhận, đang chờ khách duyệt mẫu. Rủi ro: nhà máy nghỉ Tết từ 14 đến 22/2.',
+cust:['OK, let\'s start. Can you give us the weekly update?','Được, bắt đầu nhé. Bạn cập nhật tình hình tuần này đi.'],
+steps:[
+['Mở đầu','Vâng, tôi xin cập nhật ba đơn hàng.','Sure. I have updates on three orders.'],
+['Đơn đã xong','Thứ nhất, PO 4521 đã giao đủ vào tuần trước.','First, PO 4521 was fully shipped last week.'],
+['Đơn đang làm','Thứ hai, PO 4530 gồm 2.000 cái đang ở công đoạn đánh bóng, đã xong khoảng 70%, và kịp giao ngày 25/1.','Second, PO 4530 for 2,000 pieces is in the polishing stage. It is about 70 percent complete and on track for January 25th.'],
+['Đơn đang chờ khách','Thứ ba, PO 4538 vẫn đang chờ bạn duyệt mẫu. Bạn có thể phản hồi trong tuần này không?','Third, PO 4538 is still waiting for your sample approval. Could you give us your feedback this week?'],
+['Rủi ro sắp tới','Một lưu ý nữa: nhà máy nghỉ Tết từ ngày 14 đến 22 tháng 2.','One more thing: our factory will be closed for Lunar New Year from February 14th to 22nd.'],
+['Đề nghị','Vì vậy chúng tôi đề nghị đặt các đơn tháng 3 trước ngày 31/1.','So we suggest placing your March orders before January 31st.'],
+['Kết thúc','Đó là phần cập nhật của tôi. Mọi người có câu hỏi gì không?','That\'s all from my side. Any questions?']],
+tips:['Báo theo thứ tự: đã xong → đang làm → đang chờ → rủi ro.','Dùng First, Second, Third để người nghe dễ theo dõi.','Chỉ rõ việc khách cần làm (duyệt mẫu), kèm hạn.','Cảnh báo lịch nghỉ Tết sớm, khách nước ngoài rất cần biết.'],
+hard:'stage /steɪdʒ/; on track /ɑːn træk/; feedback /ˈfiːd.bæk/; Lunar New Year /ˈluː.nɚ nuː jɪr/'},
+{name:'Dán sai nhãn',
+ctx:'Khách gọi báo 200 hộp mã GH-210 bị dán nhãn GH-220, hàng đã về kho khách ở Mỹ. Bạn kiểm tra: sản phẩm bên trong đúng, chỉ nhãn ngoài sai. Phương án: gửi nhãn đúng bằng chuyển phát nhanh, bên bạn trả tiền công dán lại.',
+cust:['We found that 200 boxes of GH-210 have GH-220 labels. This is a big problem for our warehouse.','Chúng tôi phát hiện 200 hộp GH-210 bị dán nhãn GH-220. Việc này gây rắc rối lớn cho kho của chúng tôi.'],
+steps:[
+['Xin lỗi, hiểu ảnh hưởng','Tôi rất xin lỗi, tôi hiểu việc này gây khó khăn cho kho của bạn.','I\'m very sorry. I understand this causes trouble for your warehouse.'],
+['Xác nhận mức độ lỗi','Chúng tôi đã kiểm tra hồ sơ đóng gói. Sản phẩm bên trong đúng là GH-210, chỉ có nhãn ngoài bị sai.','We have checked our packing records. The products inside are correct GH-210 parts. Only the outer labels are wrong.'],
+['Giải pháp nhanh','Hôm nay chúng tôi sẽ gửi 200 nhãn đúng bằng chuyển phát nhanh, khoảng ba ngày sẽ tới.','We will send 200 correct labels by express today. They should arrive in about three days.'],
+['Chi phí','Chúng tôi sẽ chịu tiền công dán lại nhãn. Vui lòng gửi hóa đơn cho chúng tôi.','We will cover the labor cost for relabeling. Please send us the invoice.'],
+['Phòng ngừa','Để không lặp lại, QC sẽ đối chiếu từng nhãn với packing list trước khi niêm phong thùng.','To prevent this from happening again, our QC team will check every label against the packing list before sealing the cartons.']],
+tips:['Kiểm tra lỗi ở mức nào (sai sản phẩm hay chỉ sai nhãn) trước khi đưa giải pháp.','Chọn cách nhanh và rẻ nhất cho cả hai bên: gửi nhãn thay vì gửi lại hàng.','Nói rõ ai chịu chi phí.'],
+hard:'labor /ˈleɪ.bɚ/; relabeling /riːˈleɪ.bəl.ɪŋ/; prevent /prɪˈvent/; sealing /ˈsiː.lɪŋ/'},
+{name:'Nhà cung cấp giao nguyên liệu trễ',
+ctx:'Nhà cung cấp báo lô bột kim loại bị kẹt ở cảng, trễ khoảng 1 tuần. Tồn kho chỉ đủ làm khoảng 60% PO 4545. Bạn báo khách sớm, đưa 2 phương án: giao 60% đúng hạn và 40% trễ 1 tuần, hoặc dùng bột của nhà cung cấp dự phòng (cần khách đồng ý vì đổi nguồn nguyên liệu).',
+steps:[
+['Báo sớm rủi ro','Tôi muốn báo trước với bạn một rủi ro có thể ảnh hưởng đến PO 4545.','I want to let you know early about a risk that may affect PO 4545.'],
+['Nguyên nhân','Lô bột kim loại của nhà cung cấp đang bị kẹt ở cảng và sẽ đến trễ khoảng một tuần.','Our supplier\'s shipment of metal powder is stuck at the port and will arrive about one week late.'],
+['Tác động cụ thể','Với tồn kho hiện tại, chúng tôi chỉ đủ sản xuất khoảng 60% đơn hàng.','With our current stock, we can only produce about 60 percent of the order.'],
+['Phương án A','Chúng tôi có thể giao 60% đúng hạn, còn 40% giao trễ một tuần.','We can ship 60 percent on time and the remaining 40 percent one week later.'],
+['Phương án B, cần khách duyệt','Một cách khác là dùng bột của nhà cung cấp dự phòng, nhưng cần bạn đồng ý vì nguồn nguyên liệu khác.','Another option is to use powder from a backup supplier, but we need your approval because the material source is different.'],
+['Để khách chọn, đặt hạn','Bạn muốn chọn phương án nào? Chúng tôi cần câu trả lời trước thứ Tư.','Which option would you prefer? We need your decision by Wednesday.']],
+tips:['Báo rủi ro trước khi nó thành sự cố, khách rất đánh giá cao.','Đưa 2 phương án và để khách chọn.','Đổi nguồn nguyên liệu luôn phải được khách duyệt.','Đặt hạn trả lời để kịp sản xuất.'],
+hard:'risk /rɪsk/; affect /əˈfekt/; stuck /stʌk/; backup /ˈbæk.ʌp/; prefer /prɪˈfɝː/'},
+{name:'Container bị rớt tàu',
+ctx:'Hãng tàu báo container của PO 4521 bị chuyển sang chuyến sau vì tàu quá tải. ETD đổi từ 10/3 sang 14/3, ETA dự kiến 8/4 thay vì 4/4. Bạn đã nhờ forwarder tìm chuyến sớm hơn nhưng không còn chỗ.',
+steps:[
+['Báo tin','Tôi vừa nhận thông báo từ hãng tàu: container của PO 4521 bị chuyển sang chuyến sau vì tàu quá tải.','I just heard from the shipping line that the container for PO 4521 has been rolled to the next vessel because the ship was overbooked.'],
+['Lịch mới','ETD mới là ngày 14/3 thay vì 10/3, và ngày đến dự kiến là 8/4.','The new ETD is March 14th instead of March 10th, and the estimated arrival is April 8th.'],
+['Mình đã cố gắng','Chúng tôi đã nhờ bên giao nhận tìm chuyến sớm hơn, nhưng hiện không còn chỗ.','We asked our forwarder to find an earlier vessel, but there is no space available right now.'],
+['Lựa chọn nếu gấp','Nếu bạn cần gấp một phần, chúng tôi có thể gửi vài thùng bằng đường hàng không, nhưng chi phí sẽ cao hơn nhiều.','If you urgently need some of the goods, we can send a few cartons by air, but the cost will be much higher.'],
+['Cập nhật chứng từ','Tôi sẽ gửi bạn bản nháp B/L mới khi có.','I will send you the new draft B/L once it is ready.']],
+tips:['Lỗi không do mình vẫn phải báo ngay, và cho thấy mình đã tìm cách.','Đưa lựa chọn kèm chi phí rõ ràng để khách tự cân nhắc.','Nhớ cập nhật chứng từ liên quan: B/L, ETD/ETA.'],
+hard:'shipping line /ˈʃɪp.ɪŋ laɪn/; rolled /roʊld/; overbooked /ˌoʊ.vɚˈbʊkt/; arrival /əˈraɪ.vəl/'},
+{name:'Khách đổi thiết kế giữa chừng',
+ctx:'Khách gửi bản vẽ mới, đổi vị trí logo, trong khi 1.000/3.000 cái đã gia công xong theo bản vẽ cũ. Làm theo bản mới cho 2.000 cái còn lại cần 5 ngày sửa chương trình CNC và làm mẫu duyệt. Cần hỏi khách xử lý 1.000 cái đã làm thế nào.',
+cust:['We have updated the logo position. Please use the new drawing for this order.','Chúng tôi đã đổi vị trí logo. Vui lòng dùng bản vẽ mới cho đơn này.'],
+steps:[
+['Ghi nhận','Cảm ơn bạn đã gửi bản vẽ mới.','Thank you for sending the new drawing.'],
+['Tình trạng hiện tại','Tuy nhiên, 1.000 trên 3.000 cái đã được gia công theo bản vẽ cũ.','However, 1,000 out of 3,000 pieces have already been machined according to the old drawing.'],
+['Ảnh hưởng đến tiến độ','Để làm 2.000 cái còn lại theo bản vẽ mới, chúng tôi cần khoảng 5 ngày để sửa chương trình CNC và làm mẫu cho bạn duyệt.','To make the other 2,000 pieces with the new design, we need about five days to update the CNC program and make a sample for your approval.'],
+['Hỏi về hàng đã làm','Với 1.000 cái đã làm, bạn muốn nhận như hiện tại hay muốn chúng tôi làm lại?','For the 1,000 finished pieces, would you like to accept them as they are, or should we remake them?'],
+['Chi phí phát sinh','Nếu làm lại sẽ có chi phí phát sinh, tôi sẽ gửi báo giá chi tiết.','If we remake them, there will be an extra cost. I will send you a detailed quotation.'],
+['Tạm dừng chờ xác nhận','Trong lúc chờ bạn xác nhận, chúng tôi sẽ tạm dừng sản xuất phần còn lại.','While we wait for your confirmation, we will put the remaining production on hold.']],
+tips:['Khi khách đổi thiết kế: nói rõ phần đã làm, ảnh hưởng tiến độ và chi phí.','Không tự quyết hàng đã làm, để khách chọn.','Tạm dừng sản xuất để tránh làm sai thêm.','Mọi thay đổi cần khách xác nhận bằng email.'],
+hard:'machined /məˈʃiːnd/; according to /əˈkɔːr.dɪŋ tə/; remake /ˌriːˈmeɪk/; on hold /ɑːn hoʊld/'}
+];
+
+// ---------- PHỎNG VẤN ----------
+const IVN='Đoạn mẫu dựa trên kinh nghiệm chung của bạn. Câu chuyện ví dụ và con số là mẫu, hãy sửa lại cho đúng với thực tế của bạn trước khi luyện.';
+const IV=[
+{name:'Giới thiệu bản thân',
+ctx:'Câu mở đầu gần như luôn có. Trả lời trong khoảng 1 phút: công việc hiện tại → kinh nghiệm liên quan → điểm mạnh → vì sao ứng tuyển. Không kể chuyện đời tư.',
+cust:['Could you tell me a little about yourself?','Bạn giới thiệu một chút về bản thân nhé?'],
+steps:[
+['Cảm ơn, mở đầu','Cảm ơn anh/chị đã cho tôi cơ hội phỏng vấn hôm nay.','Thank you for having me today.'],
+['Công việc hiện tại','Hiện tôi làm tại một công ty in 3D kim loại, sản xuất đầu gậy golf để xuất khẩu.','I currently work at a metal 3D printing company that makes golf club heads for export.'],
+['Phạm vi công việc','Tôi phụ trách chứng từ xuất nhập khẩu, hợp đồng mua hàng, và theo dõi số lượng sản xuất, tồn kho so với kế hoạch giao hàng.','I handle import and export documents and purchase contracts, and I track production and stock quantities against the shipping plan.'],
+['Điểm mạnh nổi bật','Tôi nói tiếng Trung lưu loát và dùng hằng ngày với ban quản lý và các công ty liên quan ở Trung Quốc, Hồng Kông.','I speak Chinese fluently and use it every day with our management and our related companies in China and Hong Kong.'],
+['Kỹ năng','Tôi cẩn thận với số liệu và quen dùng Excel để theo dõi đơn hàng.','I am careful with numbers, and I am comfortable using Excel to track orders.'],
+['Lý do ứng tuyển','Giờ tôi muốn tập trung vào vị trí theo dõi đơn hàng và làm việc trực tiếp với khách hàng quốc tế.','Now I want to focus on an order follow-up role and work directly with international customers.']],
+tips:['Nói trong 60–90 giây, đừng kể cả quá trình làm việc.','Đi theo thứ tự: hiện tại → kinh nghiệm → điểm mạnh → mục tiêu.','Chỉ chọn chi tiết liên quan đến vị trí đang ứng tuyển.',IVN],
+hard:'currently /ˈkɝː.ənt.li/; export /ˈek.spɔːrt/; fluently /ˈfluː.ənt.li/; comfortable /ˈkʌmf.tɚ.bəl/'},
+{name:'Vì sao muốn nghỉ việc hiện tại',
+ctx:'Không nói xấu công ty cũ, không than lương hay sếp. Hướng câu trả lời về điều bạn muốn học và phát triển.',
+cust:['Why do you want to leave your current job?','Vì sao bạn muốn rời công việc hiện tại?'],
+steps:[
+['Ghi nhận công ty hiện tại','Tôi đã học được rất nhiều ở công ty hiện tại, đặc biệt về chứng từ và quy trình sản xuất.','I have learned a lot at my current company, especially about trade documents and production processes.'],
+['Hạn chế của vị trí hiện tại','Tuy nhiên, công việc của tôi chủ yếu là nội bộ, tôi ít có cơ hội làm việc trực tiếp với khách hàng.','However, my work is mostly internal, and I don\'t have many chances to work directly with customers.'],
+['Mục tiêu','Tôi muốn phát triển theo hướng nghiệp vụ, theo đơn hàng từ khi nhận PO đến khi giao hàng.','I want to grow as a merchandiser and follow orders from the PO all the way to shipment.'],
+['Vì sao chọn công ty này','Công ty của anh/chị có khách hàng quốc tế và nhiều dòng sản phẩm, đúng là môi trường tôi đang tìm.','Your company works with international customers and many product lines, which is exactly the environment I am looking for.']],
+tips:['Không than phiền về lương, sếp hay đồng nghiệp.','Nói về tương lai: muốn học gì, làm gì.','Tìm hiểu trước khách hàng và sản phẩm của công ty để câu cuối cụ thể hơn.'],
+hard:'internal /ɪnˈtɝː.nəl/; merchandiser /ˈmɝː.tʃən.daɪ.zɚ/; environment /ɪnˈvaɪ.rən.mənt/'},
+{name:'Công việc theo dõi đơn hàng là gì',
+ctx:'Người phỏng vấn muốn biết bạn có hiểu đúng công việc không. Trả lời theo dòng chảy của một đơn hàng.',
+cust:['What do you think are the main duties of a merchandiser?','Theo bạn, nhiệm vụ chính của nhân viên theo dõi đơn hàng là gì?'],
+steps:[
+['Tóm tắt vai trò','Theo tôi, nhân viên theo dõi đơn hàng là cầu nối giữa khách hàng và nhà máy.','In my view, a merchandiser is the bridge between the customer and the factory.'],
+['Bắt đầu đơn','Đầu tiên là nhận PO, kiểm tra giá, số lượng, ngày giao, rồi xác nhận với khách.','First, they receive the PO, check the price, quantity and delivery date, and confirm the order with the customer.'],
+['Trong sản xuất','Sau đó theo dõi mẫu, nguyên liệu và tiến độ sản xuất, và cập nhật cho khách thường xuyên.','Then they follow up on samples, materials and production progress, and update the customer regularly.'],
+['Chất lượng','Phối hợp với QC để đảm bảo hàng đạt yêu cầu trước khi giao.','They work with QC to make sure the goods meet the requirements before shipment.'],
+['Giao hàng, thanh toán','Cuối cùng là sắp xếp giao hàng, chuẩn bị chứng từ và theo dõi thanh toán.','Finally, they arrange the shipment, prepare the documents and follow up on payment.'],
+['Quan điểm của bạn','Điều quan trọng nhất là phát hiện vấn đề sớm và báo khách trước khi thành sự cố.','The most important thing is to spot problems early and inform the customer before they become serious.']],
+tips:['Đi theo thứ tự: PO → mẫu, nguyên liệu → sản xuất → QC → giao hàng → thanh toán.','Kết thúc bằng một quan điểm của riêng bạn.'],
+hard:'bridge /brɪdʒ/; progress /ˈprɑː.ɡres/; regularly /ˈreɡ.jə.lɚ.li/; spot /spɑːt/'},
+{name:'Kể một lần đơn hàng có nguy cơ trễ',
+ctx:'Câu hỏi hành vi, trả lời theo STAR: Situation (bối cảnh) → Task (nhiệm vụ) → Action (bạn đã làm gì) → Result (kết quả). Câu chuyện dưới đây là ví dụ.',
+cust:['Can you tell me about a time when an order was at risk of being late? What did you do?','Kể về một lần đơn hàng có nguy cơ trễ. Bạn đã làm gì?'],
+steps:[
+['Situation – bối cảnh','Có lần nguyên liệu nhập khẩu của chúng tôi bị chậm thông quan, trong khi có đơn phải giao trong hai tuần.','Once, our imported raw material was delayed at customs, and we had an order to deliver in two weeks.'],
+['Task – nhiệm vụ','Nhiệm vụ của tôi là xử lý chứng từ và giảm ảnh hưởng đến kế hoạch giao hàng.','My task was to solve the document issue and reduce the impact on the delivery plan.'],
+['Action – hành động 1','Tôi làm việc với bên khai báo hải quan để bổ sung chứng từ còn thiếu ngay trong ngày.','I worked with the customs broker to provide the missing documents on the same day.'],
+['Action – hành động 2','Đồng thời, tôi kiểm tra tồn kho và cùng bộ phận sản xuất ưu tiên làm các mã gấp nhất trước.','At the same time, I checked our stock and worked with production to make the most urgent models first.'],
+['Result – kết quả','Kết quả là nguyên liệu được thông quan sau ba ngày, và chúng tôi giao hàng đúng hạn.','As a result, the material was cleared in three days, and we delivered on time.'],
+['Bài học','Từ đó, tôi luôn kiểm tra chứng từ nhập khẩu trước khi hàng đến.','Since then, I always check import documents before the goods arrive.']],
+tips:['Phần Action quan trọng nhất: nói "I" (tôi đã làm gì), đừng chỉ nói "we".','Kết quả nên có con số: mấy ngày, bao nhiêu cái, đúng hạn hay không.','Thêm một câu về bài học rút ra.',IVN],
+hard:'customs broker /ˈkʌs.təmz ˈbroʊ.kɚ/; impact /ˈɪm.pækt/; urgent /ˈɝː.dʒənt/; cleared /klɪrd/'},
+{name:'Xử lý khách hàng khó tính',
+ctx:'Người phỏng vấn muốn xem bạn có giữ bình tĩnh và có cách làm rõ ràng không. Trả lời theo các bước, nếu được thì thêm một ví dụ ngắn.',
+cust:['How do you deal with an angry or difficult customer?','Bạn xử lý thế nào với khách hàng khó tính hoặc đang tức giận?'],
+steps:[
+['Lắng nghe','Trước hết, tôi lắng nghe hết vấn đề và không ngắt lời khách.','First, I listen carefully to the whole problem and don\'t interrupt.'],
+['Thấu hiểu','Tôi cho khách thấy tôi hiểu vấn đề ảnh hưởng đến công việc của họ thế nào.','I show that I understand how the problem affects their business.'],
+['Kiểm tra sự thật','Sau đó tôi kiểm tra sự thật với nhà máy, QC và chứng từ trước khi trả lời.','Then I check the facts with the factory, QC and documents before I reply.'],
+['Giải pháp, thời gian','Tôi đưa ra giải pháp rõ ràng kèm thời gian cụ thể.','I offer a clear solution with a specific timeline.'],
+['Theo đến cùng','Và tôi theo dõi cho đến khi vấn đề được giải quyết xong.','And I follow up until the problem is completely solved.'],
+['Kinh nghiệm rút ra','Theo kinh nghiệm của tôi, khách khó tính thường chỉ muốn được tôn trọng và thấy có người chịu trách nhiệm.','In my experience, difficult customers usually just want to feel respected and see that someone is taking responsibility.']],
+tips:['Nhấn mạnh 4 ý: bình tĩnh, kiểm tra sự thật, giải pháp kèm thời gian, theo đến cùng.','Có thể kể thêm một tình huống ở tab "Tình huống" làm ví dụ.'],
+hard:'interrupt /ˌɪn.t̬əˈrʌpt/; timeline /ˈtaɪm.laɪn/; respected /rɪˈspek.tɪd/'},
+{name:'Điểm mạnh và điểm yếu',
+ctx:'Điểm mạnh phải có dẫn chứng. Điểm yếu nên là điểm thật nhưng không chí mạng, và luôn kèm cách bạn đang khắc phục.',
+cust:['What are your strengths and weaknesses?','Điểm mạnh và điểm yếu của bạn là gì?'],
+steps:[
+['Điểm mạnh 1, có dẫn chứng','Điểm mạnh đầu tiên của tôi là cẩn thận với chi tiết. Ở công ty hiện tại, tôi đối chiếu số lượng PO, sản xuất và tồn kho mỗi tuần.','My first strength is attention to detail. In my current job, I reconcile PO, production and stock quantities every week.'],
+['Điểm mạnh 2','Thứ hai, tôi nói tiếng Trung lưu loát, nên làm việc rất thuận lợi với nhà máy và nhà cung cấp Trung Quốc.','Second, I speak Chinese fluently, so I can work smoothly with Chinese factories and suppliers.'],
+['Điểm yếu thật','Điểm yếu của tôi là tiếng Anh nói chưa trôi chảy, vì nhiều năm nay tôi chủ yếu dùng tiếng Trung.','My weakness is that my spoken English is not fluent yet, because I have mainly used Chinese for many years.'],
+['Đang khắc phục','Tôi luyện nói mỗi ngày với các tình huống công việc thực tế, thậm chí tôi tự làm một trang web nhỏ để luyện tập.','I practice speaking every day with real work situations. I even built a small website for my own practice.'],
+['Mục tiêu','Tôi tin rằng trong vài tháng tới, tôi sẽ tự tin giao tiếp với khách hàng.','I believe that in a few months, I will be able to talk with customers confidently.']],
+tips:['Nói thật về tiếng Anh: người phỏng vấn sẽ nghe ra, nói trước giúp bạn chủ động.','Chuyện tự làm web để luyện là dẫn chứng rất thuyết phục cho tinh thần tự học.'],
+hard:'attention to detail /əˈten.ʃən tə ˈdiː.teɪl/; reconcile /ˈrek.ən.saɪl/; smoothly /ˈsmuːð.li/; confidently /ˈkɑːn.fə.dənt.li/'},
+{name:'Quản lý nhiều đơn cùng lúc',
+ctx:'Nói về công cụ và thói quen cụ thể, và cách bạn sắp xếp ưu tiên.',
+cust:['How do you manage many orders at the same time?','Bạn quản lý nhiều đơn hàng cùng lúc như thế nào?'],
+steps:[
+['Một bảng theo dõi','Tôi theo dõi tất cả đơn hàng trong một bảng duy nhất, gồm PO, số lượng, ngày giao và tình trạng.','I keep all orders in one tracking sheet with the PO, quantity, delivery date and status.'],
+['Cập nhật đều','Tôi cập nhật bảng mỗi ngày với số liệu sản xuất và nhập kho.','I update it every day with production and stock numbers.'],
+['Ưu tiên','Tôi ưu tiên theo ngày giao và mức độ rủi ro, đơn gấp hoặc có vấn đề được xử lý trước.','I prioritize by delivery date and risk, so urgent or problem orders come first.'],
+['Cảnh báo sớm','Tôi so số lượng còn lại với năng lực sản xuất để sớm phát hiện đơn có thể trễ.','I compare the remaining quantity with our production capacity to spot late orders early.'],
+['Báo cáo','Mỗi tuần tôi gửi một báo cáo tiến độ ngắn cho khách hàng và quản lý.','Every week, I send a short status report to customers and managers.']],
+tips:['Kể đúng công cụ bạn đang dùng thật (Excel, bảng theo dõi chung…).','Nêu rõ tiêu chí ưu tiên: ngày giao, rủi ro.'],
+hard:'prioritize /praɪˈɔːr.ə.taɪz/; status /ˈsteɪ.t̬əs/; capacity /kəˈpæs.ə.t̬i/'},
+{name:'Kinh nghiệm chứng từ xuất khẩu',
+ctx:'Liệt kê cụ thể chứng từ bạn đã làm. Phần nào chưa có kinh nghiệm thì nói thật, kèm ý "tôi học nhanh".',
+cust:['What experience do you have with export documents?','Bạn có kinh nghiệm gì về chứng từ xuất khẩu?'],
+steps:[
+['Tổng quát','Tôi chuẩn bị chứng từ cho cả hàng nhập khẩu và hàng xuất khẩu tại chỗ.','I prepare documents for both imports and on-the-spot exports.'],
+['Cụ thể','Gồm hợp đồng, hóa đơn thương mại, phiếu đóng gói và chỉ dẫn giao hàng cho hải quan.','This includes contracts, commercial invoices, packing lists and delivery instructions for customs.'],
+['Phối hợp','Tôi làm việc với bên khai báo hải quan và các bên liên quan để thông tin khớp nhau.','I work with customs brokers and all related parties to make sure the information matches.'],
+['Kỹ năng kiểm tra','Tôi luôn đối chiếu số lượng, mã hàng và giá trị giữa PO, invoice và packing list trước khi gửi.','I always cross-check quantities, part numbers and values between the PO, invoice and packing list before sending them.'],
+['Phần còn học thêm','Tôi chưa làm nhiều với vận đơn đường biển, nhưng tôi hiểu quy trình và học nhanh.','I have less experience with ocean B/Ls, but I understand the process and I learn quickly.']],
+tips:['Kể tên chứng từ cụ thể, người phỏng vấn sẽ tin hơn.','Trung thực về phần chưa làm, nhưng luôn kèm ý học nhanh.',IVN],
+hard:'cross-check /ˈkrɔːs.tʃek/; instructions /ɪnˈstrʌk.ʃənz/; ocean /ˈoʊ.ʃən/'},
+{name:'Vì sao nên tuyển bạn',
+ctx:'Tóm tắt 3 lý do mạnh nhất, khớp với yêu cầu trong tin tuyển dụng, kết bằng giá trị bạn mang lại.',
+cust:['Why should we hire you?','Vì sao chúng tôi nên tuyển bạn?'],
+steps:[
+['Hiểu sản xuất','Thứ nhất, tôi hiểu sản xuất từ bên trong nhà máy, từ nguyên liệu đến QC và đóng gói.','First, I understand manufacturing from inside the factory, from raw materials to QC and packing.'],
+['Kinh nghiệm chứng từ','Thứ hai, tôi có kinh nghiệm thực tế với chứng từ xuất nhập khẩu.','Second, I have hands-on experience with import and export documents.'],
+['Ngôn ngữ','Thứ ba, tôi nói tiếng Trung lưu loát và đang cải thiện tiếng Anh mỗi ngày, nên làm việc được với cả nhà cung cấp lẫn khách hàng.','Third, I speak fluent Chinese and I am improving my English every day, so I can work with both suppliers and customers.'],
+['Tính cách','Tôi cẩn thận, có trách nhiệm và luôn theo việc đến cùng.','I am careful and responsible, and I always follow things through to the end.'],
+['Giá trị mang lại','Tôi tin mình có thể giúp đơn hàng của công ty giao đúng hạn và giữ khách hàng hài lòng.','I believe I can help your orders ship on time and keep your customers happy.']],
+tips:['Đọc kỹ tin tuyển dụng, chọn 3 lý do khớp nhất với yêu cầu của họ.','Dùng First, Second, Third cho dễ nghe.'],
+hard:'manufacturing /ˌmæn.jəˈfæk.tʃɚ.ɪŋ/; hands-on /ˌhændzˈɑːn/; follow through /ˈfɑː.loʊ θruː/'},
+{name:'Mức lương mong muốn',
+ctx:'Đưa ra một khoảng, không đưa một con số. Tìm hiểu mặt bằng lương của vị trí trước khi đi phỏng vấn.',
+cust:['What are your salary expectations?','Mức lương mong muốn của bạn là bao nhiêu?'],
+steps:[
+['Ưu tiên công việc','Với tôi, cơ hội học hỏi và phát triển ở vị trí này rất quan trọng.','For me, the chance to learn and grow in this role is very important.'],
+['Đưa khoảng lương','Dựa trên kinh nghiệm và mặt bằng thị trường, tôi mong muốn khoảng 18 đến 22 triệu đồng mỗi tháng.','Based on my experience and the market, I am looking for around 18 to 22 million dong per month.'],
+['Linh hoạt','Tuy nhiên, tôi sẵn sàng trao đổi thêm tùy vào tổng phúc lợi của công ty.','However, I am open to discussion, depending on the full benefits package.'],
+['Hỏi lại','Anh/chị có thể cho tôi biết khoảng lương của vị trí này không?','Could you share the salary range for this position?']],
+tips:['Con số trong đoạn mẫu chỉ là ví dụ, hãy thay bằng khoảng lương bạn mong muốn.','Nói "open to discussion" để giữ đường đàm phán.'],
+hard:'expectations /ˌek.spekˈteɪ.ʃənz/; benefits package /ˈben.ə.fɪts ˈpæk.ɪdʒ/; range /reɪndʒ/'},
+{name:'Bạn có câu hỏi gì không',
+ctx:'Luôn chuẩn bị 2–3 câu hỏi. Câu hỏi tốt cho thấy bạn quan tâm thật đến công việc. Kết thúc bằng câu hỏi về bước tiếp theo.',
+cust:['Do you have any questions for us?','Bạn có câu hỏi gì cho chúng tôi không?'],
+steps:[
+['Mở đầu','Vâng, cảm ơn anh/chị. Tôi có vài câu hỏi.','Yes, thank you. I have a few questions.'],
+['Về khách hàng','Khách hàng chính của công ty đến từ những nước nào?','Which countries are your main customers from?'],
+['Về công việc hằng ngày','Một ngày làm việc điển hình của vị trí này như thế nào?','What does a typical day look like in this position?'],
+['Về đào tạo','Nhân viên mới có được đào tạo về sản phẩm và hệ thống của công ty không?','Is there any training for new staff on your products and systems?'],
+['Bước tiếp theo','Bước tiếp theo của quy trình tuyển dụng là gì ạ?','What are the next steps in the hiring process?']],
+tips:['Không hỏi những điều đã có sẵn trong tin tuyển dụng.','Nếu đã bàn lương rồi thì không hỏi lại ở đây.'],
+hard:'typical /ˈtɪp.ɪ.kəl/; training /ˈtreɪ.nɪŋ/; hiring /ˈhaɪr.ɪŋ/'}
+];
+
+// ---------- ĐỜI SỐNG & VĂN HÓA ----------
+const LF=[
+{name:'Cuối tuần của bạn',
+ctx:'Sáng thứ Hai, một đồng nghiệp nước ngoài hỏi cuối tuần bạn làm gì. Trả lời tự nhiên, kể 2–3 việc rồi hỏi lại.',
+cust:['Hey, how was your weekend?','Này, cuối tuần của bạn thế nào?'],
+steps:[
+['Trả lời chung','Khá vui, cảm ơn bạn!','It was pretty good, thanks!'],
+['Việc 1','Thứ Bảy tôi vẫn đi làm, nên Chủ nhật là ngày nghỉ duy nhất.','I worked on Saturday, so Sunday was my only day off.'],
+['Việc 2','Buổi sáng tôi ngủ nướng một chút rồi đưa con đi công viên.','In the morning, I slept in a little and then took my kid to the park.'],
+['Việc 3','Buổi tối cả nhà đi ăn lẩu ở một quán gần nhà.','In the evening, we had hotpot at a restaurant near my house.'],
+['Hỏi lại','Còn bạn thì sao? Bạn có làm gì vui không?','How about you? Did you do anything fun?']],
+tips:['Đừng chỉ nói "Fine". Kể 1–2 chi tiết rồi hỏi lại "How about you?" để câu chuyện tiếp tục.','slept in = ngủ nướng; day off = ngày nghỉ.'],
+hard:'pretty /ˈprɪt̬.i/; slept in /slept ɪn/; hotpot /ˈhɑːt.pɑːt/'},
+{name:'Quê và nơi ở',
+ctx:'Bạn mới quen một người nước ngoài. Giới thiệu quê, nơi ở hiện tại và công việc. Thay chi tiết mẫu bằng thông tin của bạn.',
+cust:['So, where are you from?','Vậy bạn quê ở đâu?'],
+steps:[
+['Quê','Tôi quê ở một thị trấn nhỏ ở đồng bằng sông Cửu Long, miền Nam Việt Nam.','I\'m originally from a small town in the Mekong Delta, in southern Vietnam.'],
+['Đặc điểm quê','Ở đó nổi tiếng với sông nước, ruộng lúa và chợ nổi.','It\'s famous for its rivers, rice fields and floating markets.'],
+['Nơi ở hiện tại','Bây giờ tôi sống và làm việc ở Bình Dương, nay thuộc Thành phố Hồ Chí Minh.','Now I live and work in Binh Duong, which is now part of Ho Chi Minh City.'],
+['Đặc điểm nơi ở','Ở đây có rất nhiều khu công nghiệp và nhà máy nước ngoài.','There are a lot of industrial parks and foreign factories here.'],
+['Công việc','Tôi làm ở một nhà máy sản xuất đầu gậy golf.','I work at a factory that makes golf club heads.'],
+['Hỏi lại','Còn bạn, bạn đến từ đâu?','What about you? Where are you from?']],
+tips:['originally from = gốc ở, quê ở.','Người nước ngoài thường không biết tỉnh nhỏ, nên nói thêm vị trí: "in the south", "near Ho Chi Minh City".','Mekong Delta = đồng bằng sông Cửu Long.'],
+hard:'originally /əˈrɪdʒ.ən.əl.i/; Mekong Delta /ˌmeɪ.kɑːŋ ˈdel.tə/; floating /ˈfloʊ.t̬ɪŋ/; industrial /ɪnˈdʌs.tri.əl/'},
+{name:'Rủ đồng nghiệp đi ăn trưa',
+ctx:'Đến giờ trưa, bạn rủ một đồng nghiệp nước ngoài mới đến đi ăn và giới thiệu món.',
+steps:[
+['Rủ','Bạn có muốn đi ăn trưa với chúng tôi không?','Would you like to join us for lunch?'],
+['Gợi ý quán','Có một quán cơm tấm ngon ngay gần nhà máy.','There\'s a good broken rice place right near the factory.'],
+['Giải thích món','Cơm tấm làm từ hạt gạo bị vỡ khi xay xát, ăn với sườn nướng, trứng và nước mắm.','Broken rice is made from rice grains that broke during milling. We eat it with grilled pork, egg and fish sauce.'],
+['Lưu ý','Nếu bạn không ăn được cay, cứ bảo họ đừng cho ớt.','If you don\'t like spicy food, just ask for no chili.'],
+['Chốt','Đi bộ chỉ khoảng năm phút. Mình đi nhé?','It\'s only a five-minute walk. Shall we go?']],
+tips:['join us = đi cùng chúng tôi; Shall we go? = mình đi nhé (lịch sự, thân thiện).','Có thể hỏi thêm: "Is there any food you don\'t eat?" (Có món nào bạn không ăn không?)'],
+hard:'broken rice /ˈbroʊ.kən raɪs/; grains /ɡreɪnz/; milling /ˈmɪl.ɪŋ/; spicy /ˈspaɪ.si/; chili /ˈtʃɪl.i/'},
+{name:'Sở thích',
+ctx:'Đồng nghiệp hỏi lúc rảnh bạn làm gì. Thay chi tiết mẫu bằng sở thích thật của bạn.',
+cust:['What do you like to do in your free time?','Lúc rảnh bạn thích làm gì?'],
+steps:[
+['Sở thích chính','Lúc rảnh tôi thích học ngoại ngữ.','In my free time, I like learning languages.'],
+['Chi tiết','Tôi dùng tiếng Trung hằng ngày ở công ty, và giờ tôi đang luyện lại tiếng Anh.','I use Chinese every day at work, and now I\'m practicing my English again.'],
+['Cách làm','Mỗi tối tôi luyện nói khoảng 20 phút trên iPad.','Every evening, I practice speaking for about 20 minutes on my iPad.'],
+['Sở thích khác','Cuối tuần tôi thích ở bên gia đình và đi cà phê với bạn bè.','On weekends, I like spending time with my family and going for coffee with friends.'],
+['Hỏi lại','Còn bạn? Bạn có sở thích gì?','How about you? What are your hobbies?']],
+tips:['like + V-ing: I like learning, I like spending…','go for coffee = đi cà phê.'],
+hard:'languages /ˈlæŋ.ɡwɪ.dʒɪz/; practicing /ˈpræk.tɪ.sɪŋ/; hobbies /ˈhɑː.biz/'},
+{name:'Thời tiết miền Nam',
+ctx:'Đồng nghiệp mới sang Việt Nam than trời nóng. Bạn giải thích về thời tiết và cho lời khuyên.',
+cust:['Is it always this hot here?','Ở đây lúc nào cũng nóng thế này à?'],
+steps:[
+['Trả lời','Gần như vậy! Miền Nam Việt Nam nóng quanh năm.','Pretty much! Southern Vietnam is hot all year round.'],
+['Hai mùa','Ở đây chỉ có hai mùa: mùa khô và mùa mưa.','We only have two seasons here: the dry season and the rainy season.'],
+['Mùa mưa','Mùa mưa khoảng từ tháng 5 đến tháng 11, thường mưa to vào buổi chiều.','The rainy season is from about May to November. It usually rains heavily in the afternoon.'],
+['Đặc điểm','Mưa thường chỉ kéo dài một hai tiếng, nên mọi người hay đợi tạnh rồi mới đi.','The rain usually lasts only an hour or two, so people often wait until it stops.'],
+['Lời khuyên','Bạn nhớ uống nhiều nước và mang theo áo mưa nhé.','Remember to drink a lot of water and keep a raincoat with you.']],
+tips:['all year round = quanh năm; Pretty much = gần như vậy (thân mật).','Có thể nói thêm: "In the north, there are four seasons." (Miền Bắc có bốn mùa.)'],
+hard:'seasons /ˈsiː.zənz/; heavily /ˈhev.əl.i/; raincoat /ˈreɪŋ.koʊt/'},
+{name:'Chúc mừng, hỏi thăm đồng nghiệp',
+ctx:'Một đồng nghiệp vừa được thăng chức, một người khác vừa nghỉ ốm đi làm lại. Bạn nói vài câu với từng người.',
+steps:[
+['Chúc mừng','Chúc mừng anh được thăng chức nhé! Anh xứng đáng lắm.','Congratulations on your promotion! You really deserve it.'],
+['Khen thêm','Ai cũng thấy anh làm việc chăm chỉ thế nào.','Everyone knows how hard you\'ve worked.'],
+['Rủ ăn mừng','Tối thứ Sáu mình đi ăn mừng nhé!','Let\'s celebrate on Friday night!'],
+['Hỏi thăm người ốm','Chị đỡ hơn chưa? Mọi người lo cho chị lắm.','Are you feeling better? We were all worried about you.'],
+['Quan tâm','Chị đừng làm quá sức, cần gì cứ nói em nhé.','Don\'t work too hard, and let me know if you need any help.']],
+tips:['Congratulations on + danh từ hoặc V-ing: on your promotion, on getting the job.','Tiếng Anh không có anh, chị, em: chỉ dùng "you" và gọi bằng tên.'],
+hard:'congratulations /kənˌɡrætʃ.əˈleɪ.ʃənz/; promotion /prəˈmoʊ.ʃən/; deserve /dɪˈzɝːv/; celebrate /ˈsel.ə.breɪt/; worried /ˈwɝː.id/'},
+{name:'Ngủ trưa và giờ làm việc',
+ctx:'Đồng nghiệp nước ngoài ngạc nhiên vì sau bữa trưa ai cũng ngủ. Bạn giải thích thói quen làm việc ở Việt Nam.',
+cust:['Why is everyone sleeping after lunch?','Sao sau bữa trưa ai cũng ngủ vậy?'],
+steps:[
+['Giải thích','Ngủ trưa là thói quen rất phổ biến ở Việt Nam.','Taking a nap after lunch is very common in Vietnam.'],
+['Lý do','Trời nóng, và mọi người bắt đầu làm việc sớm, thường từ 7 hoặc 8 giờ sáng.','It\'s hot, and people start work early, usually at 7 or 8 a.m.'],
+['Lợi ích','Ngủ 20–30 phút giúp buổi chiều tỉnh táo hơn.','A 20- to 30-minute nap helps us stay fresh in the afternoon.'],
+['Lịch làm việc','Nhiều nhà máy làm cả thứ Bảy, chỉ nghỉ Chủ nhật.','Many factories also work on Saturdays and only rest on Sundays.'],
+['Mời thử','Nếu bạn muốn thử thì cứ tự nhiên nhé!','If you want to try it, feel free!']],
+tips:['take a nap = ngủ trưa; stay fresh = tỉnh táo.','Giải thích văn hóa làm việc giúp đồng nghiệp nước ngoài bớt bất ngờ.'],
+hard:'nap /næp/; common /ˈkɑː.mən/; fresh /freʃ/'},
+{name:'Tết Nguyên Đán',
+ctx:'Gần Tết, đồng nghiệp nước ngoài hỏi Tết là gì. Giới thiệu ý nghĩa, phong tục, món ăn và lời khuyên.',
+cust:['What is Tet? Everyone is talking about it.','Tết là gì vậy? Ai cũng nói về nó.'],
+steps:[
+['Định nghĩa','Tết là Tết Nguyên Đán, ngày lễ quan trọng nhất ở Việt Nam.','Tet is the Lunar New Year. It\'s the most important holiday in Vietnam.'],
+['Thời gian','Tết thường rơi vào cuối tháng 1 hoặc tháng 2 dương lịch, và đa số công ty nghỉ khoảng một tuần.','It usually falls in late January or February, and most companies close for about a week.'],
+['Về quê','Nhiều người về quê sum họp gia đình, nên vé xe, vé tàu rất khó mua.','Many people go back to their hometowns to be with their families, so bus and train tickets are hard to get.'],
+['Phong tục','Chúng tôi dọn nhà, cúng ông bà tổ tiên, và người lớn lì xì cho trẻ con.','We clean our houses, honor our ancestors, and adults give children lucky money in red envelopes.'],
+['Món ăn','Món truyền thống là bánh chưng hoặc bánh tét, làm từ gạo nếp, đậu xanh và thịt heo.','The traditional food is banh chung or banh tet, made from sticky rice, mung beans and pork.'],
+['Lời khuyên','Nếu bạn ở lại Việt Nam dịp Tết, nhớ chuẩn bị trước vì nhiều cửa hàng đóng cửa.','If you stay in Vietnam during Tet, plan ahead because many shops will be closed.']],
+tips:['Chúc Tết: "Happy New Year!" hoặc "Happy Lunar New Year!"','lucky money = tiền lì xì; red envelope = bao lì xì; ancestors = ông bà tổ tiên.'],
+hard:'lunar /ˈluː.nɚ/; hometown /ˈhoʊm.taʊn/; honor /ˈɑː.nɚ/; ancestors /ˈæn.ses.tɚz/; envelopes /ˈen.və.loʊps/'},
+{name:'Phở và món Việt',
+ctx:'Bạn nước ngoài hỏi nên thử món Việt nào trước. Giới thiệu phở và vài món khác, rồi rủ đi ăn.',
+cust:['What Vietnamese food should I try first?','Tôi nên thử món Việt nào trước?'],
+steps:[
+['Gợi ý','Bạn nhất định phải thử phở.','You definitely have to try pho.'],
+['Mô tả','Phở là món bánh phở ăn với nước dùng bò hoặc gà.','Pho is a rice noodle soup with beef or chicken.'],
+['Nước dùng','Bí quyết là nước dùng, được ninh nhiều giờ với xương, gừng, quế và hoa hồi.','The secret is the broth. It\'s cooked for many hours with bones, ginger, cinnamon and star anise.'],
+['Cách ăn','Bạn có thể thêm rau thơm, giá, chanh và một chút ớt.','You can add fresh herbs, bean sprouts, lime and a little chili.'],
+['Món khác','Ngoài ra bạn nên thử bánh mì và gỏi cuốn.','You should also try banh mi and fresh spring rolls.'],
+['Rủ','Sáng mai mình đi ăn phở với nhau nhé?','Why don\'t we go for pho together tomorrow morning?']],
+tips:['broth = nước dùng; herbs = rau thơm; bean sprouts = giá.','Why don\'t we…? = rủ rê thân mật.','Người Mỹ thường đọc phở gần giống "fuh".'],
+hard:'definitely /ˈdef.ən.ət.li/; broth /brɑːθ/; cinnamon /ˈsɪn.ə.mən/; star anise /ˈstɑːr ˌæn.ɪs/; herbs /ɝːbz/; sprouts /spraʊts/'},
+{name:'Cà phê Việt Nam',
+ctx:'Đồng nghiệp thấy cà phê Việt quá đậm và hỏi vì sao. Giới thiệu về cà phê và văn hóa ngồi quán.',
+cust:['Why is Vietnamese coffee so strong?','Sao cà phê Việt Nam đậm thế?'],
+steps:[
+['Lý do','Vì chúng tôi chủ yếu dùng hạt Robusta, đậm và đắng hơn Arabica.','Because we mostly use Robusta beans, which are stronger and more bitter than Arabica.'],
+['Vị trí','Việt Nam là một trong những nước xuất khẩu cà phê lớn nhất thế giới.','Vietnam is one of the biggest coffee exporters in the world.'],
+['Cách pha','Cà phê thường được pha bằng phin, nhỏ từng giọt rất chậm.','The coffee is usually made with a small metal filter called a phin, and it drips very slowly.'],
+['Món phổ biến','Món phổ biến nhất là cà phê sữa đá, có sữa đặc và đá.','The most popular drink is ca phe sua da, iced coffee with condensed milk.'],
+['Văn hóa','Người Việt rất thích ngồi quán cà phê hàng giờ để trò chuyện.','Vietnamese people love sitting in coffee shops for hours, just chatting.'],
+['Gợi ý','Bạn nên thử thêm cà phê trứng, rất béo và thơm.','You should also try egg coffee. It\'s rich and creamy.']],
+tips:['bitter = đắng; condensed milk = sữa đặc.','Nếu bạn ấy không quen uống đậm, gợi ý: "Ask for less coffee and more milk."'],
+hard:'bitter /ˈbɪt̬.ɚ/; exporters /ɪkˈspɔːr.t̬ɚz/; filter /ˈfɪl.tɚ/; condensed /kənˈdenst/; creamy /ˈkriː.mi/'},
+{name:'Áo dài',
+ctx:'Bạn nước ngoài hỏi về chiếc áo dài thấy trong ảnh. Giới thiệu áo dài và khi nào người Việt mặc.',
+cust:['What is that beautiful long dress I see in photos?','Chiếc váy dài đẹp mà tôi thấy trong ảnh là gì vậy?'],
+steps:[
+['Tên','Đó là áo dài, trang phục truyền thống của Việt Nam.','That\'s the ao dai, the traditional Vietnamese dress.'],
+['Mô tả','Áo dài là áo dài ôm người, xẻ hai bên, mặc với quần dài rộng.','It\'s a long, fitted tunic with slits on both sides, worn over loose trousers.'],
+['Khi nào mặc','Phụ nữ thường mặc áo dài vào dịp Tết, đám cưới và các sự kiện quan trọng.','Women usually wear it at Tet, weddings and important events.'],
+['Đồng phục','Ở một số trường cấp ba, nữ sinh mặc áo dài trắng làm đồng phục.','At some high schools, girls wear a white ao dai as their uniform.'],
+['Nam giới','Nam giới cũng có thể mặc áo dài, nhất là trong đám cưới.','Men can wear an ao dai too, especially at weddings.'],
+['Gợi ý','Nếu bạn thích, nhiều tiệm may có thể may áo dài theo số đo chỉ trong vài ngày.','If you like, many tailor shops can make one to fit you in just a few days.']],
+tips:['tunic = áo dài qua hông; slits = đường xẻ; tailor = thợ may.'],
+hard:'traditional /trəˈdɪʃ.ən.əl/; fitted /ˈfɪt̬.ɪd/; tunic /ˈtuː.nɪk/; trousers /ˈtraʊ.zɚz/; uniform /ˈjuː.nə.fɔːrm/; tailor /ˈteɪ.lɚ/'},
+{name:'Xe máy và qua đường',
+ctx:'Đồng nghiệp mới sang sợ qua đường vì quá nhiều xe máy. Bạn giải thích và chỉ cách.',
+cust:['How do people cross the street here? There are so many motorbikes!','Ở đây người ta qua đường thế nào? Nhiều xe máy quá!'],
+steps:[
+['Thừa nhận','Đúng vậy, Việt Nam có hàng chục triệu xe máy.','Yes, Vietnam has tens of millions of motorbikes.'],
+['Lý do','Xe máy rẻ, tiện và dễ đi vào đường nhỏ.','They\'re cheap, convenient and easy to ride through small streets.'],
+['Mẹo qua đường','Khi qua đường, bạn đi chậm và đều, đừng dừng đột ngột hay chạy.','When you cross the street, walk slowly and steadily. Don\'t stop suddenly or run.'],
+['Giải thích','Người lái xe sẽ thấy bạn và tránh.','The drivers will see you and go around you.'],
+['Giờ cao điểm','Giờ cao điểm khoảng 7 giờ sáng và 5 giờ chiều, nên tránh đi lúc đó nếu được.','Rush hour is around 7 a.m. and 5 p.m., so avoid traveling then if you can.'],
+['Gợi ý','Để đi lại, bạn có thể dùng Grab, rất tiện và rẻ.','For getting around, you can use Grab. It\'s very convenient and cheap.']],
+tips:['rush hour = giờ cao điểm; get around = đi lại.','steadily = đều đều; suddenly = đột ngột.'],
+hard:'motorbikes /ˈmoʊ.t̬ɚ.baɪks/; convenient /kənˈviː.ni.ənt/; steadily /ˈsted.əl.i/; suddenly /ˈsʌd.ən.li/'},
+{name:'Cách xưng hô của người Việt',
+ctx:'Đồng nghiệp nước ngoài thắc mắc vì sao bị gọi là "anh" và vì sao người Việt hay hỏi tuổi. Bạn giải thích.',
+cust:['Why do people call me "anh"? What does it mean?','Sao mọi người gọi tôi là "anh"? Nghĩa là gì?'],
+steps:[
+['Giải thích chung','Trong tiếng Việt, cách xưng hô phụ thuộc vào tuổi và mối quan hệ.','In Vietnamese, how we address people depends on age and relationship.'],
+['Anh, chị','"Anh" nghĩa là anh trai. Người đàn ông lớn tuổi hơn mình một chút thì gọi là "anh", phụ nữ thì gọi là "chị".','"Anh" means older brother. We call a man a little older than us "anh," and a woman "chi."'],
+['Em','Người nhỏ tuổi hơn thì gọi là "em".','Someone younger is called "em."'],
+['Ý nghĩa','Đó là cách thể hiện sự tôn trọng và thân thiện, như trong một gia đình.','It\'s a way to show respect and friendliness, like in a family.'],
+['Hỏi tuổi','Vì vậy người Việt hay hỏi tuổi khi mới quen. Đó không phải là bất lịch sự đâu.','That\'s why Vietnamese people often ask your age when they first meet you. It\'s not rude.'],
+['Khuyến khích','Bạn thử gọi đồng nghiệp là anh, chị xem, họ sẽ rất vui.','Try calling your coworkers "anh" or "chi." They will love it.']],
+tips:['address someone = xưng hô với ai.','Người phương Tây coi tuổi và lương là chuyện riêng tư, nên giải thích trước sẽ tránh hiểu lầm.'],
+hard:'address /əˈdres/; relationship /rɪˈleɪ.ʃən.ʃɪp/; friendliness /ˈfrend.li.nəs/; rude /ruːd/'},
+{name:'Gợi ý du lịch Việt Nam',
+ctx:'Đồng nghiệp được nghỉ một tuần và hỏi nên đi đâu. Gợi ý theo sở thích.',
+cust:['I have a week off. Where should I travel in Vietnam?','Tôi được nghỉ một tuần. Nên đi du lịch đâu ở Việt Nam?'],
+steps:[
+['Tùy sở thích','Còn tùy bạn thích gì.','It depends on what you like.'],
+['Biển','Nếu thích biển, bạn có thể đi Nha Trang hoặc Phú Quốc.','If you like beaches, you can go to Nha Trang or Phu Quoc.'],
+['Phố cổ','Nếu thích lịch sử và văn hóa, Hội An rất đẹp, nhất là buổi tối có đèn lồng.','If you like history and culture, Hoi An is beautiful, especially at night with all the lanterns.'],
+['Mát mẻ','Muốn trốn nóng thì lên Đà Lạt, khí hậu mát quanh năm.','If you want to escape the heat, try Da Lat. It\'s cool all year round.'],
+['Gần đây','Nếu chỉ có hai ngày, đi miền Tây xem chợ nổi cũng rất thú vị.','If you only have two days, a trip to the Mekong Delta to see the floating markets is great.'],
+['Lời khuyên','Nhớ đặt vé sớm, nhất là dịp lễ.','Remember to book early, especially during holidays.']],
+tips:['It depends on… = còn tùy…','lanterns = đèn lồng; escape the heat = trốn nóng.'],
+hard:'beaches /ˈbiː.tʃɪz/; lanterns /ˈlæn.t̬ɚnz/; escape /ɪˈskeɪp/'}
+];
+
+// ---------- STATE ----------
+let saved={};try{saved=JSON.parse(localStorage.getItem('ew1')||'{}')}catch(e){}
+const S=Object.assign({tab:'flash',topic:0,zh:true,rate:0.9,timer:6,only:false,known:{},rp:0,em:0,vg:0,sc:0,iv:0,lf:0,scMode:'step'},saved);
+const KEY=()=>({iv:'iv',life:'lf'}[S.tab]||'sc'),CL=()=>({iv:IV,lf:LF}[KEY()]||SC),CI=()=>S[KEY()]||0,setCI=v=>{S[KEY()]=v};
+const LBL=()=>({iv:{n:'Câu hỏi',w:'Người phỏng vấn hỏi',m:'Bạn trả lời bằng một đoạn',t:'Mẹo trả lời'},lf:{n:'Chủ đề',w:'Bạn bè hỏi',m:'Bạn nói một đoạn',t:'Ghi chú & mẹo'}}[KEY()]||{n:'Tình huống',w:'Khách nói',m:'Bạn nói một đoạn hoàn chỉnh',t:'Bài học xử lý'});
+let scOpen=new Set(),scShow=false;
+const save=()=>{try{localStorage.setItem('ew1',JSON.stringify(S))}catch(e){}};
+let ci=0,shown=false,tmr=null,rt=0,rpShow=false,allEn=false,openLines=new Set();
+const app=document.getElementById('app');
+const $=s=>app.querySelector(s);
+function toast(t){const el=document.getElementById('toast');el.textContent=t;el.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>el.style.display='none',3500)}
+
+// ---------- SPEECH ----------
+const syn=window.speechSynthesis;let voice=null;
+function pickVoice(){if(!syn)return;const vs=syn.getVoices().filter(v=>/en[-_]US/i.test(v.lang));voice=vs.find(v=>/Samantha|Ava|Aaron|Google US|Jenny|Aria/.test(v.name))||vs[0]||null}
+if(syn){pickVoice();syn.onvoiceschanged=pickVoice}
+function speak(t,r){if(!syn){toast('Trình duyệt này không đọc được giọng mẫu');return}syn.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';if(voice)u.voice=voice;u.rate=r||S.rate;syn.speak(u)}
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+const CT={"i'm":'i am',"i'll":'i will',"we'll":'we will',"you'll":'you will',"he's":'he is',"it's":'it is',"that's":'that is',"what's":'what is',"didn't":'did not',"doesn't":'does not',"don't":'do not',"haven't":'have not',"can't":'can not',"cannot":'can not',"i'd":'i would',"we're":'we are',"they're":'they are',"percent":'%'};
+const norm=s=>s.toLowerCase().replace(/[’]/g,"'").replace(/(\d)[,.](\d)/g,'$1$2').replace(/%/g,' % ').replace(/[^a-z0-9'% ]+/g,' ').split(/\s+/).filter(Boolean).flatMap(w=>(CT[w]||w).split(' ')).map(w=>w.replace(/^'+|'+$/g,'').replace(/'s$/,'')).filter(Boolean);
+let curR=null;
+function listen(target,out,enEl,long,btn){
+ if(curR){try{curR.stop()}catch(e){}return}
+ if(!SR){out.textContent='Trình duyệt này chưa nhận được giọng nói. Trên iPad hãy mở bằng Safari và bật Siri & Đọc chính tả.';return}
+ const r=new SR();curR=r;r.lang='en-US';r.interimResults=false;r.maxAlternatives=1;r.continuous=!!long;
+ let heard='',err='';const lbl=btn?btn.textContent:'';
+ if(btn)btn.textContent='Dừng & chấm';
+ out.textContent=long?'Đang nghe… nói hết cả đoạn rồi bấm "Dừng & chấm"':'Đang nghe… hãy nói câu tiếng Anh';
+ r.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)heard+=' '+e.results[i][0].transcript};
+ r.onerror=e=>{err=e.error};
+ r.onend=()=>{curR=null;if(btn)btn.textContent=lbl;
+  if(!heard.trim()){out.textContent=(err==='not-allowed'||err==='service-not-allowed')?'Micro đang bị chặn. Bản xem trước trong Claude không dùng được micro, hãy mở bản đăng trên Netlify bằng Safari.':'Chưa nghe rõ, thử lại nhé.';return}
+  heard=heard.trim();if(enEl){if(enEl.classList.contains('gone'))scShow=true;enEl.classList.remove('hide','gone')}const H=new Set(norm(heard));const A=norm(target);
+  const hit=A.filter(w=>H.has(w)).length;const sc=A.length?Math.round(100*hit/A.length):0;
+  out.innerHTML='';const b=document.createElement('b');b.textContent='"'+heard+'"';
+  out.append('Máy nghe được: ',b,' · khớp '+sc+'%'+(sc>=80?' — tốt lắm!':' — từ gạch chấm là từ bị thiếu'));
+  if(enEl){enEl.innerHTML='';target.split(/(\s+)/).forEach(p=>{const ws=norm(p);const s=document.createElement('span');s.textContent=p;if(ws.length&&ws.some(w=>!H.has(w)))s.className='miss';enEl.append(s)})}};
+ try{r.start()}catch(e){curR=null;if(btn)btn.textContent=lbl;out.textContent='Không bật được micro.'}
+}
+let rec=null,chunks=[],recURL=null;
+async function toggleRec(btn){
+ const play=$('[data-act=playrec]');
+ if(rec&&rec.state==='recording'){rec.stop();return}
+ if(!navigator.mediaDevices||!window.MediaRecorder){toast('Thiết bị này chưa hỗ trợ ghi âm');return}
+ try{const s=await navigator.mediaDevices.getUserMedia({audio:true});chunks=[];rec=new MediaRecorder(s);
+  rec.ondataavailable=e=>chunks.push(e.data);
+  rec.onstop=()=>{s.getTracks().forEach(t=>t.stop());if(recURL)URL.revokeObjectURL(recURL);recURL=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType||'audio/mp4'}));btn.textContent='Ghi âm giọng mình';btn.classList.remove('on');if(play)play.disabled=false};
+  rec.start();btn.textContent='Dừng ghi';btn.classList.add('on')
+ }catch(e){toast('Micro đang bị chặn. Hãy mở bản trên Netlify bằng Safari để ghi âm.')}
+}
+function clearRec(){if(rec&&rec.state==='recording')rec.stop();if(recURL){URL.revokeObjectURL(recURL);recURL=null}}
+
+// ---------- VIEWS ----------
+const key=i=>T[S.topic].id+'-'+i;
+function deck(){const t=T[S.topic];let ids=t.items.map((_,i)=>i);if(S.only){const f=ids.filter(i=>!S.known[key(i)]);if(f.length)ids=f}return ids}
+const knownIn=t=>t.items.filter((_,i)=>S.known[t.id+'-'+i]).length;
+function total(){let k=0,n=0;T.forEach(t=>{k+=knownIn(t);n+=t.items.length});document.getElementById('total').textContent='Đã thuộc '+k+'/'+n+' câu'}
+const hardHtml=h=>h?'<div class="ipa">'+h.split(';').map(x=>{x=x.trim();const m=x.match(/^(.*?)(\/.*\/)(.*)$/);return '<span>'+(m?'<b>'+m[1].trim()+'</b> '+m[2]+m[3]:x)+'</span>'}).join('')+'</div>':'';
+
+function flash(){
+ const t=T[S.topic],ids=deck();if(!ids.includes(ci))ci=ids[0];const it=t.items[ci];
+ const allDone=knownIn(t)===t.items.length;
+ app.innerHTML=`
+ <div class="scroll topics">${T.map((x,i)=>`<button data-topic="${i}" class="${i==S.topic?'on':''}">${x.name}<small>${knownIn(x)}/${x.items.length}</small></button>`).join('')}</div>
+ <div class="card">
+  <div class="meta"><span>Câu ${ids.indexOf(ci)+1}/${ids.length} · ${t.name}${S.only&&allDone?' · đã thuộc hết, đang ôn lại':''}</span><span>${S.known[key(ci)]?'Đã thuộc':''}</span></div>
+  <p class="vi">${it[0]}</p>${S.zh?`<p class="zhl zh">${it[1]}</p>`:''}
+  ${shown?`
+   <div style="height:18px"></div>
+   <p class="en" id="en">${it[2]}</p>${hardHtml(it[3])}
+   <div class="row"><button class="pri" data-act="say">Nghe mẫu</button><button data-act="slow">Nghe chậm</button><button data-act="listen">Nói thử để chấm</button><button data-act="rec">Ghi âm giọng mình</button><button data-act="playrec" ${recURL?'':'disabled'}>Nghe lại</button></div>
+   <div class="out" id="out"></div>
+   <div class="grade"><button data-act="again">Chưa thuộc</button><button class="pri" data-act="ok">Thuộc rồi</button></div>`
+  :`<div class="bar"><i id="bi"></i></div>
+   <p style="color:var(--mut);margin:0 0 14px;font-size:15px">Hãy tự nói câu này bằng tiếng Anh, thành tiếng, rồi mới bấm xem đáp án.</p>
+   <div class="row"><button class="pri" data-act="show">Xem đáp án</button><button data-act="prev">‹ Câu trước</button><button data-act="next">Câu sau ›</button></div>`}
+ </div>
+ <div class="opts">
+  <label><input type="checkbox" id="zh" ${S.zh?'checked':''}> Hiện tiếng Trung</label>
+  <label><input type="checkbox" id="only" ${S.only?'checked':''}> Chỉ ôn câu chưa thuộc</label>
+  <label>Đếm ngược <select id="timer">${[0,4,6,8,10].map(v=>`<option value="${v}" ${v==S.timer?'selected':''}>${v?v+' giây':'Tắt'}</option>`).join('')}</select></label>
+  <label>Tốc độ đọc <select id="rate">${[[0.7,'Chậm'],[0.9,'Vừa'],[1,'Bình thường']].map(([v,l])=>`<option value="${v}" ${v==S.rate?'selected':''}>${l}</option>`).join('')}</select></label>
+ </div>
+ <p class="note">Tên người, số PO, ngày tháng trong câu là ví dụ mẫu. Bấm vào "Nói thử để chấm" để máy so câu bạn nói với câu mẫu.</p>`;
+ clearTimeout(tmr);
+ if(!shown&&S.timer>0){const bi=$('#bi');requestAnimationFrame(()=>{bi.style.transition='width '+S.timer+'s linear';bi.style.width='100%'});tmr=setTimeout(()=>{if(S.tab==='flash'&&!shown){shown=true;render();speak(it[2])}},S.timer*1000)}
+}
+function move(d){const ids=deck();let n;if(d>0){n=ids.find(i=>i>ci);if(n===undefined)n=ids[0]}else{n=ids.filter(i=>i<ci).pop();if(n===undefined)n=ids[ids.length-1]}ci=n;shown=false;clearRec();render()}
+
+function role(){
+ const r=RP[S.rp],done=rt>=r.turns.length;
+ const hist=r.turns.slice(0,rt).map(x=>`<div class="bub them"><div class="who">Khách</div>${x[0]}</div><div class="bub me"><div class="who">Bạn</div>${x[3]}</div>`).join('');
+ const c=done?null:r.turns[rt];
+ app.innerHTML=`
+ <div class="scroll topics">${RP.map((x,i)=>`<button data-rp="${i}" class="${i==S.rp?'on':''}">${x.name}</button>`).join('')}</div>
+ <div class="card">
+  <div class="meta"><span>Lượt ${Math.min(rt+1,r.turns.length)}/${r.turns.length}</span><span>Khách nói tiếng Anh, bạn trả lời</span></div>
+  ${hist}
+  ${done?`<h3 style="margin:16px 0 6px">Xong cuộc hội thoại!</h3><p style="color:var(--mut);margin:0">Làm lại thêm 2–3 lần, lần sau cố gắng không xem câu mẫu.</p><div class="row"><button class="pri" data-act="rpreset">Làm lại</button></div>`:`
+  <div class="bub them"><div class="who">Khách</div><div class="en" style="font-size:20px;color:inherit">${c[0]}</div><details style="margin-top:6px;font-size:15px;color:var(--mut)"><summary>Dịch</summary>${c[1]}</details></div>
+  <div class="row" style="margin-top:4px"><button data-act="rpsay">Nghe khách nói</button></div>
+  <div class="task"><b>Bạn cần nói:</b> ${c[2]}</div>
+  <div class="row"><button data-act="rplisten">Nói thử để chấm</button><button data-act="rpmodel">${rpShow?'Ẩn câu mẫu':'Xem câu mẫu'}</button><button class="pri" data-act="rpnext">Lượt tiếp ›</button></div>
+  ${rpShow?`<div class="bub me" style="margin-top:12px"><div class="who">Câu mẫu</div><span id="en">${c[3]}</span></div><div class="row"><button data-act="rpmodelsay">Nghe câu mẫu</button></div>`:''}
+  <div class="out" id="out"></div>`}
+ </div>`;
+}
+
+function scen(){
+ const s=CL()[CI()],full=S.scMode==='full',para=s.steps.map(x=>x[2]).join(' ');
+ app.innerHTML=`
+ <div class="scroll topics">${CL().map((x,i)=>`<button data-sc="${i}" class="${i==CI()?'on':''}">${x.name}</button>`).join('')}</div>
+ <div class="card">
+  <div class="meta"><span>${LBL().n} ${CI()+1}/${CL().length}</span><span>${LBL().m}</span></div>
+  <h2 class="sh">${s.name}</h2>
+  <p class="ctx">${s.ctx}</p>
+  ${s.cust?`<div class="bub them"><div class="who">${LBL().w}</div><div class="en" style="font-size:20px;color:inherit">${s.cust[0]}</div><details style="margin-top:6px;font-size:15px;color:var(--mut)"><summary>Dịch</summary>${s.cust[1]}</details></div><div class="row" style="margin-top:0"><button data-act="sccust">Nghe câu hỏi</button></div>`:''}
+ </div>
+ <div class="card" style="margin-top:14px">
+  <div class="row" style="margin-top:0"><button data-act="scstep" class="${full?'':'on'}">Tập từng câu</button><button data-act="scfull" class="${full?'on':''}">Nói cả đoạn</button></div>
+  ${full?`
+   <p class="hint">Nhìn dàn ý, nói liền một mạch cả đoạn tiếng Anh. Bấm "Nói thử để chấm" trước khi nói, nói xong bấm "Dừng & chấm".</p>
+   <ol class="plan">${s.steps.map(x=>`<li>${x[0]}</li>`).join('')}</ol>
+   <div class="row"><button class="pri" data-act="sclisten">Nói thử để chấm</button><button data-act="rec">Ghi âm giọng mình</button><button data-act="playrec" ${recURL?'':'disabled'}>Nghe lại</button></div>
+   <div class="out" id="out"></div>
+   <div class="row"><button data-act="scshow">${scShow?'Ẩn đoạn mẫu':'Xem đoạn mẫu'}</button><button data-act="scsay">Nghe cả đoạn mẫu</button></div>
+   <p class="en para ${scShow?'':'gone'}" id="en">${para}</p>`
+  :`
+   <p class="hint">Mỗi bước: đọc mục đích và câu tiếng Việt, tự nói tiếng Anh, rồi chạm vào ô để xem câu mẫu.</p>
+   ${s.steps.map((x,i)=>`<div class="step"><div class="sl">Bước ${i+1} · ${x[0]}</div><div class="v">${x[1]}</div><div class="e en ${scOpen.has(i)?'':'hide'}" data-sl="${i}" id="e${i}">${x[2]}</div><div class="row" style="margin-top:6px"><button data-ssay="${i}">Nghe</button><button data-scheck="${i}">Nói thử để chấm</button></div><div class="out" id="o${i}"></div></div>`).join('')}
+   <div class="row"><button class="pri" data-act="scsay">Nghe cả đoạn</button><button data-act="scall">${scOpen.size===s.steps.length?'Che tất cả':'Hiện tất cả'}</button></div>`}
+ </div>
+ <div class="card" style="margin-top:14px">
+  <h3 class="sh" style="font-size:20px">${LBL().t}</h3>
+  <ul class="tips">${s.tips.map(t=>`<li>${t}</li>`).join('')}</ul>
+  ${hardHtml(s.hard)}
+ </div>`;
+}
+
+function mail(){
+ const m=EM[S.em];
+ app.innerHTML=`
+ <div class="scroll topics">${EM.map((x,i)=>`<button data-em="${i}" class="${i==S.em?'on':''}">${x.name}</button>`).join('')}</div>
+ <div class="card">
+  <div class="meta"><span>Đọc dòng tiếng Việt, tự nói hoặc viết ra tiếng Anh, rồi chạm vào ô để xem.</span></div>
+  <div class="subj en">Subject: ${m.subj}</div>
+  ${m.lines.map((l,i)=>`<div class="line"><div class="v">${l[0]}</div><div class="e en ${allEn||openLines.has(i)?'':'hide'}" data-line="${i}">${l[1]}</div><div class="row" style="margin-top:6px"><button data-mline="${i}">Nghe</button></div></div>`).join('')}
+  <div class="row"><button class="pri" data-act="allen">${allEn?'Che tiếng Anh':'Hiện tất cả tiếng Anh'}</button><button data-act="copy">Copy email tiếng Anh</button></div>
+ </div>`;
+}
+
+function vocab(){
+ const g=V[S.vg];
+ app.innerHTML=`
+ <div class="scroll topics">${V.map((x,i)=>`<button data-vg="${i}" class="${i==S.vg?'on':''}">${x.name}</button>`).join('')}</div>
+ <div class="card">${g.items.map((w,i)=>`<div class="vrow"><div><div class="w en">${w[0]}</div><div class="p">${w[1]}</div></div><div class="m">${w[2]}${S.zh?` · <span class="zh">${w[3]}</span>`:''}</div><button data-vw="${i}">Nghe</button></div>`).join('')}</div>`;
+}
+
+function help(){
+ app.innerHTML=`<div class="card help">
+ <h2>Cách học mỗi ngày (15–20 phút)</h2>
+ <ol>
+  <li><b>Phản xạ (10 phút):</b> nhìn câu tiếng Việt, nói to câu tiếng Anh trong lúc thanh đếm ngược chạy. Xem đáp án, nghe mẫu, nói lại 2–3 lần theo giọng mẫu. Bấm "Thuộc rồi" khi nói trôi chảy không cần nhìn.</li>
+  <li><b>Shadowing:</b> bấm "Ghi âm giọng mình", đọc theo câu mẫu, rồi "Nghe lại" để so với giọng mẫu. Chú ý các từ có IPA.</li>
+  <li><b>Nhập vai (5 phút):</b> mỗi ngày một cuộc hội thoại. Lần đầu được xem câu mẫu, các lần sau cố gắng tự nói.</li>
+  <li><b>Tình huống (10 phút, 2–3 buổi/tuần):</b> đọc tình huống và bài học xử lý. Tập từng câu trước, khi đã quen thì chuyển sang "Nói cả đoạn": chỉ nhìn dàn ý, nói liền mạch và ghi âm lại.</li>
+  <li><b>Phỏng vấn (trước buổi phỏng vấn 2–3 tuần, mỗi ngày 2 câu):</b> sửa đoạn mẫu cho đúng với bản thân, tập từng câu, rồi chỉ nhìn dàn ý và trả lời cả đoạn, ghi âm lại như đang phỏng vấn thật.</li>
+  <li><b>Đời sống (lúc rảnh):</b> mỗi ngày một chủ đề trò chuyện hoặc giới thiệu văn hóa Việt Nam, sửa chi tiết mẫu cho đúng với bạn.</li>
+  <li><b>Email (5 phút):</b> che tiếng Anh, tự viết lại từng dòng, sau đó mới mở ra so.</li>
+ </ol>
+ <h2 style="margin-top:20px">Lộ trình gợi ý</h2>
+ <ul>
+  <li>Tuần 1–3: Số, ngày, số lượng · Chào hỏi & xã giao · Gọi điện & họp online · Câu email thường dùng</li>
+  <li>Tuần 4–8: Xác nhận đơn hàng · Tiến độ & báo trễ · Mẫu & chất lượng · Giao hàng & chứng từ · Thanh toán · các mẫu email</li>
+  <li>Tuần 9 trở đi: Báo giá & đàm phán · Nguyên liệu & nhà cung cấp · 3 ngành · Nhập vai · Phỏng vấn xin việc</li>
+ </ul>
+ <h2 style="margin-top:20px">Điểm "khớp %" nghĩa là gì</h2>
+ <ul>
+  <li>Máy nghe bạn nói rồi so từng từ với câu mẫu. Từ nào máy không nghe ra sẽ bị gạch chấm.</li>
+  <li>Đây là chấm "máy có hiểu bạn không", không phải chấm từng âm. Khớp từ 80% trở lên là người Mỹ nghe hiểu được.</li>
+  <li>Nếu một từ cứ bị gạch chấm, hãy xem IPA của từ đó, nghe chậm rồi ghi âm so lại.</li>
+ </ul>
+ <h2 style="margin-top:20px">Dùng trên iPad</h2>
+ <ul>
+  <li>Mở bằng Safari, chọn Chia sẻ → Thêm vào MH chính để mở như một ứng dụng.</li>
+  <li>Muốn dùng micro (chấm điểm, ghi âm): mở bản đăng trên Netlify, bật Cài đặt → Siri và Đọc chính tả.</li>
+  <li>Giọng đọc mẫu là giọng Mỹ có sẵn trên iPad. Muốn giọng hay hơn: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → English (US) → tải giọng "Enhanced".</li>
+  <li>Tiến độ "Đã thuộc" được lưu trên trình duyệt của iPad này.</li>
+ </ul></div>`;
+}
+
+function render(){
+ document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===S.tab));
+ ({flash,scen,iv:scen,life:scen,role,mail,vocab,help}[S.tab]||flash)();total();save();
+}
+
+// ---------- EVENTS ----------
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.tab=b.dataset.tab;shown=false;scOpen.clear();scShow=false;if(curR){try{curR.stop()}catch(x){}}clearRec();clearTimeout(tmr);if(syn)syn.cancel();render()});
+app.addEventListener('change',e=>{const id=e.target.id;
+ if(id==='zh')S.zh=e.target.checked;if(id==='only'){S.only=e.target.checked;shown=false}
+ if(id==='timer'){S.timer=+e.target.value;shown=false}if(id==='rate')S.rate=+e.target.value;render()});
+app.addEventListener('click',e=>{
+ const b=e.target.closest('button,[data-line],[data-sl]');if(!b)return;const d=b.dataset;
+ if(d.sc){setCI(+d.sc);scOpen.clear();scShow=false;clearRec();return render()}
+ if(d.sl){scOpen.add(+d.sl);b.classList.remove('hide');return}
+ if(d.ssay)return speak(CL()[CI()].steps[+d.ssay][2]);
+ if(d.scheck){const i=+d.scheck;scOpen.add(i);return listen(CL()[CI()].steps[i][2],$('#o'+i),$('#e'+i),false,b)}
+ if(d.topic){S.topic=+d.topic;ci=0;shown=false;clearRec();return render()}
+ if(d.rp){S.rp=+d.rp;rt=0;rpShow=false;return render()}
+ if(d.em){S.em=+d.em;allEn=false;openLines.clear();return render()}
+ if(d.vg){S.vg=+d.vg;return render()}
+ if(d.line){openLines.add(+d.line);return render()}
+ if(d.mline)return speak(EM[S.em].lines[+d.mline][1]);
+ if(d.vw)return speak(V[S.vg].items[+d.vw][0].replace(/\(.*?\)/g,''));
+ const it=T[S.topic].items[ci],rc=RP[S.rp].turns[rt];
+ switch(d.act){
+  case 'show':shown=true;clearTimeout(tmr);render();speak(it[2]);break;
+  case 'prev':move(-1);break;case 'next':move(1);break;
+  case 'say':speak(it[2]);break;case 'slow':speak(it[2],0.65);break;
+  case 'listen':listen(it[2],$('#out'),$('#en'));break;
+  case 'rec':toggleRec(b);break;
+  case 'playrec':if(recURL){new Audio(recURL).play().catch(()=>toast('Không phát được bản ghi'))}break;
+  case 'ok':S.known[key(ci)]=1;move(1);break;
+  case 'again':delete S.known[key(ci)];move(1);break;
+  case 'rpsay':speak(rc[0]);break;
+  case 'rpmodel':rpShow=!rpShow;render();break;
+  case 'rpmodelsay':speak(rc[3]);break;
+  case 'rplisten':listen(rc[3],$('#out'),$('#en'));break;
+  case 'rpnext':rt++;rpShow=false;render();if(RP[S.rp].turns[rt])speak(RP[S.rp].turns[rt][0]);break;
+  case 'rpreset':rt=0;rpShow=false;render();speak(RP[S.rp].turns[0][0]);break;
+  case 'sccust':speak(CL()[CI()].cust[0]);break;
+  case 'scstep':S.scMode='step';render();break;
+  case 'scfull':S.scMode='full';scShow=false;render();break;
+  case 'scsay':speak(CL()[CI()].steps.map(x=>x[2]).join(' '));break;
+  case 'scshow':scShow=!scShow;$('#en').classList.toggle('gone',!scShow);b.textContent=scShow?'Ẩn đoạn mẫu':'Xem đoạn mẫu';break;
+  case 'sclisten':listen(CL()[CI()].steps.map(x=>x[2]).join(' '),$('#out'),$('#en'),true,b);break;
+  case 'scall':{const n=CL()[CI()].steps.length;if(scOpen.size===n)scOpen.clear();else for(let i=0;i<n;i++)scOpen.add(i);render();break}
+  case 'allen':allEn=!allEn;openLines.clear();render();break;
+  case 'copy':{const m=EM[S.em];const txt='Subject: '+m.subj+'\n\n'+m.lines.map(l=>l[1]).join('\n');
+   if(navigator.clipboard)navigator.clipboard.writeText(txt).then(()=>toast('Đã copy email'),()=>toast('Không copy được, hãy chọn và copy thủ công'));else toast('Không copy được');break}
+ }
+});
+document.addEventListener('keydown',e=>{if(S.tab!=='flash'||e.target.closest('select,input'))return;
+ if(e.key===' '&&!shown){e.preventDefault();shown=true;clearTimeout(tmr);render();speak(T[S.topic].items[ci][2])}
+ if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1)});
+render();
+}
+</script>
+</body>
+</html>
