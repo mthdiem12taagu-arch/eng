@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#121a3a">
 <title>English for Order Follow-up</title>
 <meta name="claude:search" content="A personal English speaking-practice web app for an order follow-up (merchandiser) job in export manufacturing. You see a Vietnamese sentence with Chinese, say it in English, then reveal the answer with US audio, IPA for hard words, speech checking and voice recording for shadowing. Also has role-play calls with customers, business email templates and industry vocabulary for golf heads, electronics and furniture. Flashcard style, cobalt and white.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d14,#e8ebf5);--mut:light-dark(#596075,#9aa3bd);--pale:light-dark(#eef2ff,#141a33);--line:light-dark(#d6ddf5,#263056);--blue:light-dark(#1240e0,#6f8cff);--on:#fff}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#0a0d18;--ink:#e8ebf5;--mut:#9aa3bd;--pale:#131932;--line:#2a3460;--blue:#7d97ff;--on:#0a0d18}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
 h1,h2,h3,.en{font-family:"Space Grotesk",Inter,system-ui,sans-serif}
@@ -28,15 +28,15 @@ button:disabled{opacity:.4}
 <body>
 
 <style>
-header{background:#1240e0;color:#fff}
+header{background:#121a3a;color:#fff;border-bottom:1px solid #2a3460}
 header .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 20px;padding-top:22px;padding-bottom:18px}
 header h1{margin:0;font-size:clamp(28px,4.5vw,44px);line-height:1.05;font-weight:700}
 header p{margin:6px 0 0;opacity:.85;font-size:15px}
 #total{font-size:15px;opacity:.9}
-nav{background:#0b2aa8}
+nav{background:#0d1430}
 nav .scroll{padding:8px 0;flex-wrap:wrap}
 nav button{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
-nav button.on{background:#fff;color:#1240e0;border-color:#fff;font-weight:600}
+nav button.on{background:var(--blue);color:var(--on);border-color:var(--blue);font-weight:600}
 </style>
 <header><div class="wrap"><div><h1>English for Order Follow-up</h1><p>Luyện nói phản xạ tiếng Anh cho nhân viên nghiệp vụ, theo dõi đơn hàng</p></div><div id="total"></div></div></header>
 <nav><div class="wrap scroll" id="tabs">
@@ -68,7 +68,7 @@ main{padding:18px 0 40px}
 .opts select,.opts input{font-size:16px}
 .bub{border-radius:14px;padding:14px 16px;margin:10px 0;max-width:46em}
 .them{background:var(--bg);border:1px solid var(--line)}
-.me{background:var(--blue);color:#fff;margin-left:auto}
+.me{background:var(--blue);color:var(--on);margin-left:auto}
 .who{font-size:13px;opacity:.75;margin-bottom:2px}
 .task{border-left:4px solid var(--blue);padding:8px 14px;margin:14px 0;background:var(--bg);border-radius:0 10px 10px 0}
 .line{padding:12px 0;border-bottom:1px solid var(--line)}
